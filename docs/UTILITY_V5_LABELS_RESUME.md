@@ -14,3 +14,6 @@ Runtime: .venv-qwen35-clean/bin/python scripts/resume_v5_labels.py --run outputs
 Preparation: scripts/resume_v5_labels.py --prepare (already done; DO NOT repeat).
 Tests: scripts/test_v5_labels_resume.py
 Summary: outputs/utility_expansion_v5_labels_resume/summary.json; progress/error/owned-worker receipts in the same run. Startup is verified separately before background handoff. Inspect only when asked; no continuous monitoring.
+
+
+Startup verified on GPUs [0, 1]: 102 real completed model requests and 103 actual continuation transitions at snapshot. Strict loading, shared frozen weights, cached activation contract, native prefix/lookahead validation and unchanged method hashes passed. This is only startup validation; no trained Probe or new utility benefit claim. Leave bounded background execution; no continuous monitoring. Evidence: utility_expansion_v5/labels_resume_startup_audit.json.

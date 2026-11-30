@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "checked_unix": 1796001995.90792,
+  "source_commit": "025954ef1ba3cc9060e750ea978f3d9ddead4e9b",
+  "actual_gpus": [
+    0,
+    1
+  ],
+  "workers": [
+    {
+      "pid": 598454,
+      "gpu": 0,
+      "generation_receipts": 52,
+      "real_branch_transitions": 52,
+      "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "strict_loading": true,
+      "shared_frozen_weights": true,
+      "progress": {
+        "stage": "continued_fixed_state",
+        "task": "alf-00d2b6f59d3ab2e9",
+        "case": "utility-v2/alf-00d2b6f59d3ab2e9/never/seed1/7"
+      },
+      "label_counts": {
+        "neutral": 1
+      }
+    },
+    {
+      "pid": 598457,
+      "gpu": 1,
+      "generation_receipts": 50,
+      "real_branch_transitions": 51,
+      "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "strict_loading": true,
+      "shared_frozen_weights": true,
+      "progress": {
+        "stage": "continued_fixed_state",
+        "task": "alf-07373773a8b26eff",
+        "case": "utility-v2/alf-07373773a8b26eff/always/seed1/8"
+      },
+      "label_counts": {}
+    }
+  ],
+  "no_source_episode_recollection": true,
+  "no_probe_training": true,
+  "cost_snapshot": {
+    "stage": "new_train",
+    "new_recovery_cost": {
+      "tokens": 46743,
+      "model_calls": 96,
+      "transition_queries": 172,
+      "audit_capture_bundles": 178
+    },
+    "completed_new_tasks": 0,
+    "new_labels": 1,
+    "retained_old_task_operations": 100
+  },
+  "note": "Startup only; live requests may be pending. No new utility or trained-Probe effectiveness claim."
+}

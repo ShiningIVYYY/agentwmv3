@@ -392,3 +392,6 @@ Phase6. Proof: docs/utility_expansion_v5/budget_resume_startup_audit.json.
 ## 2026-11-29 fixed-label continuation
 
 Previous source-first run stopped on a du/atomic-temp race;80 source pairs complete,35/80 Train label task bundles complete,Validation40/40 processed. User requested continue collection. Reuse all sources and completed labels; process only446 previously selected states in45 Train tasks. Retain21TrainHelp/8ValHelp; no Probe training in this label-only recovery. Renew bounded24h time, preserve original global/phase token-call-query caps and charge4080-token/4-call unknown upper before allocating6,263,520tokens/10,349calls.1-2 actual empty GPUs, no Test/freshDev/Memory/Gate change. See UTILITY_V5_LABELS_RESUME.md. Startup/test receipts determine actual run status; do not infer efficacy from label counts.
+
+
+Startup verified on GPUs [0, 1]: 102 real completed model requests and 103 actual continuation transitions at snapshot. Strict loading, shared frozen weights, cached activation contract, native prefix/lookahead validation and unchanged method hashes passed. This is only startup validation; no trained Probe or new utility benefit claim. Leave bounded background execution; no continuous monitoring. Evidence: utility_expansion_v5/labels_resume_startup_audit.json.
