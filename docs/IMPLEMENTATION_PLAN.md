@@ -387,3 +387,8 @@ Active run outputs/utility_expansion_v5_remaining; stopped recoveries remain
 immutable. Original budget/deadline unchanged. Leave bounded background
 execution without continuous monitoring. No Probe trained or Test/freshDev/
 Phase6. Proof: docs/utility_expansion_v5/budget_resume_startup_audit.json.
+
+
+## 2026-11-29 fixed-label continuation
+
+Previous source-first run stopped on a du/atomic-temp race;80 source pairs complete,35/80 Train label task bundles complete,Validation40/40 processed. User requested continue collection. Reuse all sources and completed labels; process only446 previously selected states in45 Train tasks. Retain21TrainHelp/8ValHelp; no Probe training in this label-only recovery. Renew bounded24h time, preserve original global/phase token-call-query caps and charge4080-token/4-call unknown upper before allocating6,263,520tokens/10,349calls.1-2 actual empty GPUs, no Test/freshDev/Memory/Gate change. See UTILITY_V5_LABELS_RESUME.md. Startup/test receipts determine actual run status; do not infer efficacy from label counts.

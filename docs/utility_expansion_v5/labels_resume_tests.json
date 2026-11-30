@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "tests": 11,
+  "command": ".venv-qwen35-clean/bin/python scripts/test_v5_labels_resume.py -v",
+  "elapsed_seconds": 28.896,
+  "scope": "Actual sealed corpus and disk/budget regression; no model efficacy claim",
+  "recorded_unix": 1796001761.962912
+}
