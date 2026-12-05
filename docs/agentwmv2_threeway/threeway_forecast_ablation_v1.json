@@ -1,0 +1,1542 @@
+{
+  "schema": "agentwmv2-threeway-result-snapshot-v1",
+  "experiment": "threeway_forecast_ablation_v1",
+  "synced_at_utc": "2026-12-05T22:06:44.376568+00:00",
+  "source_updated_at_utc": "2026-12-05T22:04:18.020172+00:00",
+  "phase": "evaluation_seed_0",
+  "source_code_commit": "f6f21b3b56fd08e1d969aa2e2aaf3aa1b0c281c9",
+  "source_code_location": "lab worktree; source not introduced into agentwmv3 default runtime by this results-only branch",
+  "source_summary_canonical_sha256": "0df70827fd8b8a1bfa50f5ea874405cf1b8615df964cacc2a4438a61df4c787c",
+  "task_manifest_canonical_sha256": "ff2180cbf2522f2c6053309e78bdae1fda6a9ef443ce0e5d6fc554dd0b448bb5",
+  "models": {
+    "agent": "osunlp/early-experience-scienceworld, sr subdirectory (Qwen2.5-7B-Instruct)",
+    "world_model": "X1AOX1A/WorldModel-Sciworld-Qwen2.5-7B"
+  },
+  "sampling": {
+    "actor_temperature": 0.4,
+    "review_temperature": 0.4,
+    "classifier_temperature": 0,
+    "classifier_seed": 0,
+    "wm_temperature": 0,
+    "actor_tokens": 512,
+    "review_tokens": 256,
+    "classifier_tokens": 128,
+    "wm_tokens": 512,
+    "actor_prompt_limit": 4096,
+    "wm_context_limit": 32768,
+    "max_steps": 100,
+    "max_rounds": 3
+  },
+  "policy": {
+    "purpose": "Test whether predictions add value beyond the same selective review policy",
+    "ablation": "Route WM still consumes the original WM-branch budget, but receives unavailable forecast and never constructs WM",
+    "fixed": "same router prompt, reviewer, decoding and cap rules; all arms newly run",
+    "caps": {
+      "wm_branch": 10,
+      "self_branch": 10,
+      "max_rounds": 3,
+      "max_real_steps": 100
+    },
+    "randomness": "same nominal seeds; record exact request hashes; batching is not assumed deterministic",
+    "comparison": "on-policy development ablation, not exact-state causal intervention or equal-token comparison",
+    "context": "same truncation rules; removing forecast may retain more real context under the fixed input limit",
+    "scope": "same 30 training-distribution development tasks, chosen in prior experiment; no held-out generalization claim",
+    "result_selection": "run all 3 seeds; no stop or parameter selection using current success rates",
+    "allocation": {
+      "sr_gpu": 3,
+      "wm_gpu": 2,
+      "other_gpus_untouched": true
+    }
+  },
+  "manifest": {
+    "protocol": "scienceworld-context-v2",
+    "env": "scienceworld",
+    "tasks": [
+      {
+        "task_id": "sciworld_1451",
+        "index": 1451,
+        "taskName": "test-conductivity",
+        "variationIdx": 15,
+        "task_description_sha256": "700f6687b61c0895ca9446e9b59b3a9bb508bd0c778d60cec81fbf7957dc39ab",
+        "initial_score": 5
+      },
+      {
+        "task_id": "sciworld_1452",
+        "index": 1452,
+        "taskName": "test-conductivity",
+        "variationIdx": 16,
+        "task_description_sha256": "3372275ce79de35c78ea31d31be79bb4944a5200ed7aa83f92f277ca54acb58a",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1453",
+        "index": 1453,
+        "taskName": "test-conductivity",
+        "variationIdx": 17,
+        "task_description_sha256": "64f53909095ed31d02ea1fe773e11df1410fabeabfea8677f5e77c007c87983c",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1454",
+        "index": 1454,
+        "taskName": "test-conductivity",
+        "variationIdx": 18,
+        "task_description_sha256": "9ba495c6fe0af6e4701360b7b3376189dbbc4cea9d2445337ff596f1e5367f19",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1455",
+        "index": 1455,
+        "taskName": "test-conductivity",
+        "variationIdx": 19,
+        "task_description_sha256": "bccc5b57e36eb381d3bb1c83ee0b31de1a3a38bd4983ce70b0d0c65e46797ca1",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2351",
+        "index": 2351,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 15,
+        "task_description_sha256": "527c6ed458d64fb97ff302703018d9edc425a74cf4641e61540544cb25bcbf7c",
+        "initial_score": 5
+      },
+      {
+        "task_id": "sciworld_2352",
+        "index": 2352,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 16,
+        "task_description_sha256": "c90827276b3ef0df5d1311969ac9bfeab1b76a8dbba11ee1aaaa79e35430bc2c",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2353",
+        "index": 2353,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 17,
+        "task_description_sha256": "5da22ca1b071970e697e4cc1afcf454fa6a924d6b4d4fb599631859cb03afe2b",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2354",
+        "index": 2354,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 18,
+        "task_description_sha256": "a9cbf0a9988b9b230f93848945b393e5f64b9041bb07ea9f4b41fba9be8204f5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2355",
+        "index": 2355,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 19,
+        "task_description_sha256": "bc7d8fe84294fed9f7a81b2677a2f4fd051f3571d867bd035588f0ec46665f86",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_135",
+        "index": 135,
+        "taskName": "use-thermometer",
+        "variationIdx": 15,
+        "task_description_sha256": "4e299b0a82b898875c06cdf4fa9ebb4caf3d71585972cf21e08f92c70934afc5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_136",
+        "index": 136,
+        "taskName": "use-thermometer",
+        "variationIdx": 16,
+        "task_description_sha256": "65b3b6bd494de4619b158e67fb7750deba419a0b89883c18d3cc4a5735a4f48f",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_137",
+        "index": 137,
+        "taskName": "use-thermometer",
+        "variationIdx": 17,
+        "task_description_sha256": "350b1c667d1cce831c25f64315493807ee293f4acb6637d982492fa38fff1ba5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_138",
+        "index": 138,
+        "taskName": "use-thermometer",
+        "variationIdx": 18,
+        "task_description_sha256": "61dede142623c78a4140b82ee9dc10d805b002e6022ebc0e8b3aed50a1bcf61f",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_139",
+        "index": 139,
+        "taskName": "use-thermometer",
+        "variationIdx": 19,
+        "task_description_sha256": "f80941502a0a9df5f2e55027bbfa3dc345be01ae1360c9067fdbd13112a9f5dd",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_678",
+        "index": 678,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 18,
+        "task_description_sha256": "8c8ac187c6368b09609f3ce8ea09553789ef5303839402113b27ecd35212fdf7",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_680",
+        "index": 680,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 20,
+        "task_description_sha256": "6a4aed95d293718e56fa8571da1366c1c7b4010595ead5a17c28613f441f12cc",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_681",
+        "index": 681,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 21,
+        "task_description_sha256": "7ee03d1ee33c35ea6994ff408ad28f9cdae9db155892b367e145830f3c48c859",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_682",
+        "index": 682,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 22,
+        "task_description_sha256": "9a50ea5606bd4edf492aa8ba3a6f60d9ab813f3214069e575525b46c22e15c19",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_683",
+        "index": 683,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 23,
+        "task_description_sha256": "7ee03d1ee33c35ea6994ff408ad28f9cdae9db155892b367e145830f3c48c859",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4258",
+        "index": 4258,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 18,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4259",
+        "index": 4259,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 19,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4260",
+        "index": 4260,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 20,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4261",
+        "index": 4261,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 21,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4262",
+        "index": 4262,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 22,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2951",
+        "index": 2951,
+        "taskName": "find-living-thing",
+        "variationIdx": 15,
+        "task_description_sha256": "7a39bcfd18ab23f9d8281f228e2741be521a8340172f3eaebcf843b9251dbce2",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2952",
+        "index": 2952,
+        "taskName": "find-living-thing",
+        "variationIdx": 16,
+        "task_description_sha256": "e725fac4b75d1f45d4ce8c2444e2723bec08e1926f94f622a7dcbe4e758e5322",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2953",
+        "index": 2953,
+        "taskName": "find-living-thing",
+        "variationIdx": 17,
+        "task_description_sha256": "a530e8e3da5eac9f116b9224d88995ab7f14fda749aa15c5a69f6c1352270df1",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2954",
+        "index": 2954,
+        "taskName": "find-living-thing",
+        "variationIdx": 18,
+        "task_description_sha256": "630856f270ee9c68ad2a7edc814eb89190a6225db004e48f14351f8d75e0e650",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2955",
+        "index": 2955,
+        "taskName": "find-living-thing",
+        "variationIdx": 19,
+        "task_description_sha256": "987af47ca20ef3610c2bfbb0fb560b35a28037aab000439cd4805b965ac10235",
+        "initial_score": 0
+      }
+    ],
+    "AgentEval_revision": "1f090d52ef01a83a889da02699e34a500e35a274",
+    "test_sha256": "78fbe5ed7ba545f1a2ee08397a5e740f622872b6a3ee70315d349c4287675c79",
+    "scienceworld_version": "1.2.3",
+    "simulator_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+    "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
+  },
+  "expected_instances": 270,
+  "groups": {
+    "seed_0/pure": {
+      "completed": 20,
+      "successes": 18,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 488,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 1261418
+    },
+    "seed_0/tri_wm": {
+      "completed": 28,
+      "successes": 22,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 604,
+      "wm_calls": 131,
+      "wm_tokens": 424810,
+      "wm_steps": 131,
+      "self_steps": 104,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 601,
+      "classifier_errors": 0,
+      "budget_skips": 87,
+      "changed_steps": 47,
+      "review_calls": 235,
+      "replan_calls": 133,
+      "review_interface_errors": 0,
+      "replan_rejections": 86,
+      "all_model_tokens": 3271530
+    },
+    "seed_0/tri_no_forecast": {
+      "completed": 16,
+      "successes": 12,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 521,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 120,
+      "self_steps": 83,
+      "forecast_withheld_steps": 120,
+      "classifier_calls": 439,
+      "classifier_errors": 0,
+      "budget_skips": 144,
+      "changed_steps": 51,
+      "review_calls": 203,
+      "replan_calls": 114,
+      "review_interface_errors": 0,
+      "replan_rejections": 63,
+      "all_model_tokens": 2493166
+    },
+    "seed_1/pure": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    },
+    "seed_1/tri_wm": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    },
+    "seed_1/tri_no_forecast": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    },
+    "seed_2/pure": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    },
+    "seed_2/tri_wm": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    },
+    "seed_2/tri_no_forecast": {
+      "completed": 0,
+      "successes": 0,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 0,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "forecast_withheld_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 0
+    }
+  },
+  "comparisons": {
+    "seed_0/tri_wm_vs_pure": {
+      "paired": 20,
+      "failure_to_success": [
+        "sciworld_2352"
+      ],
+      "success_to_failure": [
+        "sciworld_2353",
+        "sciworld_2355"
+      ],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_0/tri_no_forecast_vs_pure": {
+      "paired": 16,
+      "failure_to_success": [],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_678"
+      ],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_0/tri_wm_vs_tri_no_forecast": {
+      "paired": 16,
+      "failure_to_success": [
+        "sciworld_2352",
+        "sciworld_678"
+      ],
+      "success_to_failure": [
+        "sciworld_2353"
+      ],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_1/tri_wm_vs_pure": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_1/tri_no_forecast_vs_pure": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_1/tri_wm_vs_tri_no_forecast": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_2/tri_wm_vs_pure": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_2/tri_no_forecast_vs_pure": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    },
+    "seed_2/tri_wm_vs_tri_no_forecast": {
+      "paired": 0,
+      "failure_to_success": [],
+      "success_to_failure": [],
+      "swaps_with_neither_arm_changing_actions": []
+    }
+  },
+  "outcomes": {
+    "seed_0/pure": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2352": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      }
+    },
+    "seed_0/tri_wm": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 6,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 3,
+        "wm_steps": 1,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 2,
+        "wm_steps": 1,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "wm_steps": 7,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 10,
+        "wm_steps": 6,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 1,
+        "self_steps": 7,
+        "wm_steps": 1,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 5,
+        "self_steps": 3,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "wm_steps": 7,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 5,
+        "self_steps": 6,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 4,
+        "self_steps": 10,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 3,
+        "wm_steps": 3,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "wm_steps": 2,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 0,
+        "wm_steps": 6,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 0,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 4,
+        "self_steps": 0,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 7,
+        "self_steps": 1,
+        "wm_steps": 7,
+        "forecast_withheld_steps": 0
+      }
+    },
+    "seed_0/tri_no_forecast": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 0,
+        "self_steps": 9,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "wm_steps": 7,
+        "forecast_withheld_steps": 7
+      },
+      "sciworld_2352": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 10,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "wm_steps": 9,
+        "forecast_withheld_steps": 9
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 0,
+        "self_steps": 7,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 5
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "wm_steps": 4,
+        "forecast_withheld_steps": 4
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "wm_steps": 6,
+        "forecast_withheld_steps": 6
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 0,
+        "forecast_withheld_steps": 0
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "wm_steps": 5,
+        "forecast_withheld_steps": 5
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 0,
+        "self_steps": 4,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "wm_steps": 10,
+        "forecast_withheld_steps": 10
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "wm_steps": 6,
+        "forecast_withheld_steps": 6
+      },
+      "sciworld_678": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "wm_steps": 8,
+        "forecast_withheld_steps": 8
+      }
+    },
+    "seed_1/pure": {},
+    "seed_1/tri_wm": {},
+    "seed_1/tri_no_forecast": {},
+    "seed_2/pure": {},
+    "seed_2/tri_wm": {},
+    "seed_2/tri_no_forecast": {}
+  },
+  "variation_audit": {
+    "cases": 9,
+    "gains": 7,
+    "losses": 2,
+    "replay_errors": 0,
+    "replay_outcome_matches": 18,
+    "replay_sequences": 18,
+    "limitation": "Selected outcome-discordant cases; describes variation, not an unbiased estimate or causal WM benefit.",
+    "cases_detail": [
+      {
+        "case_id": "seed_0_sciworld_2951",
+        "seed": 0,
+        "task_id": "sciworld_2951",
+        "gain": true,
+        "first_difference": {
+          "step": 2,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "go to hallway",
+            "routed": "go to hallway"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 16,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": -100,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 18,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_0_sciworld_139",
+        "seed": 0,
+        "task_id": "sciworld_139",
+        "gain": false,
+        "first_difference": {
+          "step": 1,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "open door to outside",
+            "routed": "open door to hallway"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 58,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [
+              {
+                "step": 49,
+                "field": "next_observation"
+              },
+              {
+                "step": 50,
+                "field": "observation"
+              }
+            ],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 100,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": 85,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_1_sciworld_2955",
+        "seed": 1,
+        "task_id": "sciworld_2955",
+        "gain": true,
+        "first_difference": {
+          "step": 4,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "open door to kitchen",
+            "routed": "look around"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 10,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": -100,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 13,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_2355",
+        "seed": 2,
+        "task_id": "sciworld_2355",
+        "gain": false,
+        "first_difference": {
+          "step": 8,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "go to workshop",
+            "routed": "go to workshop"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 22,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 60,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": 60,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_2353",
+        "seed": 2,
+        "task_id": "sciworld_2353",
+        "gain": true,
+        "first_difference": {
+          "step": 7,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "open door to hallway",
+            "routed": "open door to hallway"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 26,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": -100,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 32,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_4260",
+        "seed": 2,
+        "task_id": "sciworld_4260",
+        "gain": true,
+        "first_difference": {
+          "step": 2,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "focus on baby baby hedgehog",
+            "routed": "focus on ant"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 100,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": 0,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 14,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_681",
+        "seed": 2,
+        "task_id": "sciworld_681",
+        "gain": true,
+        "first_difference": {
+          "step": 7,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "open oven",
+            "routed": "open oven"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 100,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": 75,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 25,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_2951",
+        "seed": 2,
+        "task_id": "sciworld_2951",
+        "gain": true,
+        "first_difference": {
+          "step": 3,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "open door to kitchen",
+            "routed": "open door to kitchen"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 67,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": -100,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 16,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      },
+      {
+        "case_id": "seed_2_sciworld_139",
+        "seed": 2,
+        "task_id": "sciworld_139",
+        "gain": true,
+        "first_difference": {
+          "step": 2,
+          "field": "output",
+          "room_display_order_only": false,
+          "same_recorded_actor_input_and_sampling": true,
+          "actor_output_differs": true,
+          "actions": {
+            "pure": "go to hallway",
+            "routed": "go to hallway"
+          },
+          "warning": "Same input and nominal seed do not guarantee deterministic batched generation; this does not identify a numerical cause."
+        },
+        "replays": {
+          "pure": {
+            "status": "completed",
+            "executed_steps": 40,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": false,
+            "score": -100,
+            "recorded_success": false,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          },
+          "tri_skip": {
+            "status": "completed",
+            "executed_steps": 27,
+            "terminal_before_sequence_end": false,
+            "semantic_or_score_mismatches": [],
+            "display_order_differences": [],
+            "success": true,
+            "score": 100,
+            "recorded_success": true,
+            "terminal_result_matches": true,
+            "fixed_actions_only": true,
+            "model_calls": 0
+          }
+        }
+      }
+    ]
+  },
+  "limitations": "Development cohort reused to isolate information contribution; all main outcomes freshly generated. Not equal-token or exact-state causal estimate.",
+  "preflight": {
+    "pure": {
+      "completed": 6,
+      "expected": 6
+    },
+    "forced_wm": {
+      "completed": 6,
+      "expected": 6
+    },
+    "forced_no_forecast": {
+      "completed": 6,
+      "expected": 6
+    },
+    "tri_no_forecast": {
+      "completed": 6,
+      "expected": 6
+    }
+  }
+}

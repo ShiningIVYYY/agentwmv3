@@ -1,5 +1,9 @@
 # agentwmv3
 
+<!-- AGENTWMV2_THREEWAY_RESULTS -->
+AgentWMv2 补充实验：[SR-7B 三路分流最终结果与预测信息消融进度](docs/AGENTWMV2_THREEWAY_RESULTS.md)。450 次开发评测已完成；最佳组 64/90，纯 Agent 57/90。采用 ScienceWorld 1.2.3，与本仓库当前 9B／1.3.0 方法分别记录；270 次消融仍在运行，链接内为带时间戳快照。
+<!-- /AGENTWMV2_THREEWAY_RESULTS -->
+
 Phase5.9 Experience-Only supplement COMPLETE: same12tasks×seeds0/1,original9B/Reviewer/Memory/Replay. Mean−2.7917/SR0%,173623Tokens/14verified lookaheads; Never−.5417/Always3.3333/Internal−10.8333/Full−19.375 retained. No Internal computation. Source/cost/initial-state/causal/prefix audit passes. See [report](docs/PHASE5_9_EXTERNAL_ONLY.md). SR integration is separate and still in progress; no Phase6.
 
 Early Experience SR Actor trial COMPLETE: strict frozen Qwen2.5-7B SR load passes; native-H2 scores83/−100/5, mean−4/SR0 of3. Structured3/3 attempts fail;7/7 generations lack required spans. Matched9B native control has2 completed−100 and1 format failure; no complete-cohort ranking. Public training-corpus Goal overlap prevents clean-generalization claims. No Gate/Reviewer/Memory/threshold/Paper/default change, no Test rollout or Phase6. See [trial report](docs/EE_SR_ACTOR_TRIAL.md).

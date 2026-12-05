@@ -1,0 +1,4836 @@
+{
+  "schema": "agentwmv2-threeway-result-snapshot-v1",
+  "experiment": "threeway_v1",
+  "synced_at_utc": "2026-12-05T22:06:44.376568+00:00",
+  "source_updated_at_utc": "2026-12-05T14:31:54.686952+00:00",
+  "phase": "completed",
+  "source_code_commit": "9a4f1a43b7670c23f3bb6ac6e02f31edbc56b6df",
+  "source_code_location": "lab worktree; source not introduced into agentwmv3 default runtime by this results-only branch",
+  "source_summary_canonical_sha256": "4398ebbd4761c0c1ab34eb94c096c38c2c1f945fb3ff11d42231548e94d1c24d",
+  "task_manifest_canonical_sha256": "ff2180cbf2522f2c6053309e78bdae1fda6a9ef443ce0e5d6fc554dd0b448bb5",
+  "models": {
+    "agent": "osunlp/early-experience-scienceworld, sr subdirectory (Qwen2.5-7B-Instruct)",
+    "world_model": "X1AOX1A/WorldModel-Sciworld-Qwen2.5-7B"
+  },
+  "sampling": {
+    "actor_temperature": 0.4,
+    "review_temperature": 0.4,
+    "classifier_temperature": 0,
+    "classifier_seed": 0,
+    "wm_temperature": 0,
+    "actor_tokens": 512,
+    "review_tokens": 256,
+    "classifier_tokens": 128,
+    "wm_tokens": 512,
+    "actor_prompt_limit": 4096,
+    "wm_context_limit": 32768,
+    "max_steps": 100,
+    "max_rounds": 3
+  },
+  "policy": {
+    "route_choices": "DIRECT/SELF/WM plus explicit uncertainty skip/call ablation",
+    "wm_budget_per_episode": 10,
+    "self_budget_per_episode": 10,
+    "fixed_reviewer": "single-step-observation-v2/unchanged since diagnostic",
+    "forecasts": "one original-action forecast per WM step; never predict replacement candidates",
+    "no_wm_paths": "DIRECT and SELF never initialize or query WM; real feedback is committed on every route",
+    "information": "classifier uses actor-visible real history only; reviewer forecast is observation-only/provider-blind",
+    "random_budget_fit": "independent on-policy calibration task lengths and route counts only; never use success labels",
+    "fairness": "same episode caps; report achieved call rates, actual forecasts and all inference tokens. No exact test-budget-match claim if rates differ.",
+    "history": "unchanged action keeps actor output exactly; replacements use fixed neutral history wording in all routed arms",
+    "allocation": {
+      "sr_gpu": 3,
+      "wm_gpu": 2,
+      "other_gpus_untouched": true
+    },
+    "scope": "Fresh training-distribution development tasks; no official benchmark or significance claim"
+  },
+  "manifest": {
+    "protocol": "scienceworld-context-v2",
+    "env": "scienceworld",
+    "tasks": [
+      {
+        "task_id": "sciworld_1451",
+        "index": 1451,
+        "taskName": "test-conductivity",
+        "variationIdx": 15,
+        "task_description_sha256": "700f6687b61c0895ca9446e9b59b3a9bb508bd0c778d60cec81fbf7957dc39ab",
+        "initial_score": 5
+      },
+      {
+        "task_id": "sciworld_1452",
+        "index": 1452,
+        "taskName": "test-conductivity",
+        "variationIdx": 16,
+        "task_description_sha256": "3372275ce79de35c78ea31d31be79bb4944a5200ed7aa83f92f277ca54acb58a",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1453",
+        "index": 1453,
+        "taskName": "test-conductivity",
+        "variationIdx": 17,
+        "task_description_sha256": "64f53909095ed31d02ea1fe773e11df1410fabeabfea8677f5e77c007c87983c",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1454",
+        "index": 1454,
+        "taskName": "test-conductivity",
+        "variationIdx": 18,
+        "task_description_sha256": "9ba495c6fe0af6e4701360b7b3376189dbbc4cea9d2445337ff596f1e5367f19",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_1455",
+        "index": 1455,
+        "taskName": "test-conductivity",
+        "variationIdx": 19,
+        "task_description_sha256": "bccc5b57e36eb381d3bb1c83ee0b31de1a3a38bd4983ce70b0d0c65e46797ca1",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2351",
+        "index": 2351,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 15,
+        "task_description_sha256": "527c6ed458d64fb97ff302703018d9edc425a74cf4641e61540544cb25bcbf7c",
+        "initial_score": 5
+      },
+      {
+        "task_id": "sciworld_2352",
+        "index": 2352,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 16,
+        "task_description_sha256": "c90827276b3ef0df5d1311969ac9bfeab1b76a8dbba11ee1aaaa79e35430bc2c",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2353",
+        "index": 2353,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 17,
+        "task_description_sha256": "5da22ca1b071970e697e4cc1afcf454fa6a924d6b4d4fb599631859cb03afe2b",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2354",
+        "index": 2354,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 18,
+        "task_description_sha256": "a9cbf0a9988b9b230f93848945b393e5f64b9041bb07ea9f4b41fba9be8204f5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2355",
+        "index": 2355,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 19,
+        "task_description_sha256": "bc7d8fe84294fed9f7a81b2677a2f4fd051f3571d867bd035588f0ec46665f86",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_135",
+        "index": 135,
+        "taskName": "use-thermometer",
+        "variationIdx": 15,
+        "task_description_sha256": "4e299b0a82b898875c06cdf4fa9ebb4caf3d71585972cf21e08f92c70934afc5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_136",
+        "index": 136,
+        "taskName": "use-thermometer",
+        "variationIdx": 16,
+        "task_description_sha256": "65b3b6bd494de4619b158e67fb7750deba419a0b89883c18d3cc4a5735a4f48f",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_137",
+        "index": 137,
+        "taskName": "use-thermometer",
+        "variationIdx": 17,
+        "task_description_sha256": "350b1c667d1cce831c25f64315493807ee293f4acb6637d982492fa38fff1ba5",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_138",
+        "index": 138,
+        "taskName": "use-thermometer",
+        "variationIdx": 18,
+        "task_description_sha256": "61dede142623c78a4140b82ee9dc10d805b002e6022ebc0e8b3aed50a1bcf61f",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_139",
+        "index": 139,
+        "taskName": "use-thermometer",
+        "variationIdx": 19,
+        "task_description_sha256": "f80941502a0a9df5f2e55027bbfa3dc345be01ae1360c9067fdbd13112a9f5dd",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_678",
+        "index": 678,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 18,
+        "task_description_sha256": "8c8ac187c6368b09609f3ce8ea09553789ef5303839402113b27ecd35212fdf7",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_680",
+        "index": 680,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 20,
+        "task_description_sha256": "6a4aed95d293718e56fa8571da1366c1c7b4010595ead5a17c28613f441f12cc",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_681",
+        "index": 681,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 21,
+        "task_description_sha256": "7ee03d1ee33c35ea6994ff408ad28f9cdae9db155892b367e145830f3c48c859",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_682",
+        "index": 682,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 22,
+        "task_description_sha256": "9a50ea5606bd4edf492aa8ba3a6f60d9ab813f3214069e575525b46c22e15c19",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_683",
+        "index": 683,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 23,
+        "task_description_sha256": "7ee03d1ee33c35ea6994ff408ad28f9cdae9db155892b367e145830f3c48c859",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4258",
+        "index": 4258,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 18,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4259",
+        "index": 4259,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 19,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4260",
+        "index": 4260,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 20,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4261",
+        "index": 4261,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 21,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_4262",
+        "index": 4262,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 22,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2951",
+        "index": 2951,
+        "taskName": "find-living-thing",
+        "variationIdx": 15,
+        "task_description_sha256": "7a39bcfd18ab23f9d8281f228e2741be521a8340172f3eaebcf843b9251dbce2",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2952",
+        "index": 2952,
+        "taskName": "find-living-thing",
+        "variationIdx": 16,
+        "task_description_sha256": "e725fac4b75d1f45d4ce8c2444e2723bec08e1926f94f622a7dcbe4e758e5322",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2953",
+        "index": 2953,
+        "taskName": "find-living-thing",
+        "variationIdx": 17,
+        "task_description_sha256": "a530e8e3da5eac9f116b9224d88995ab7f14fda749aa15c5a69f6c1352270df1",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2954",
+        "index": 2954,
+        "taskName": "find-living-thing",
+        "variationIdx": 18,
+        "task_description_sha256": "630856f270ee9c68ad2a7edc814eb89190a6225db004e48f14351f8d75e0e650",
+        "initial_score": 0
+      },
+      {
+        "task_id": "sciworld_2955",
+        "index": 2955,
+        "taskName": "find-living-thing",
+        "variationIdx": 19,
+        "task_description_sha256": "987af47ca20ef3610c2bfbb0fb560b35a28037aab000439cd4805b965ac10235",
+        "initial_score": 0
+      }
+    ],
+    "AgentEval_revision": "1f090d52ef01a83a889da02699e34a500e35a274",
+    "test_sha256": "78fbe5ed7ba545f1a2ee08397a5e740f622872b6a3ee70315d349c4287675c79",
+    "scienceworld_version": "1.2.3",
+    "simulator_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+    "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
+  },
+  "expected_instances": 450,
+  "groups": {
+    "seed_0/pure": {
+      "completed": 30,
+      "successes": 20,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1067,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "direct_steps": 0,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 3350475,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1067,
+          "total_tokens": 3350475,
+          "seconds": 13786.33185329847
+        }
+      }
+    },
+    "seed_0/tri_skip": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1175,
+      "wm_calls": 173,
+      "wm_tokens": 558935,
+      "wm_steps": 173,
+      "self_steps": 167,
+      "direct_steps": 835,
+      "uncertain_steps": 45,
+      "classifier_calls": 738,
+      "classifier_errors": 0,
+      "budget_skips": 520,
+      "changed_steps": 67,
+      "review_calls": 340,
+      "replan_calls": 150,
+      "review_interface_errors": 0,
+      "replan_rejections": 83,
+      "all_model_tokens": 6031834,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1175,
+          "total_tokens": 3769936,
+          "seconds": 11850.765592707321
+        },
+        "routing": {
+          "calls": 738,
+          "total_tokens": 1119955,
+          "seconds": 1051.3529462181032
+        },
+        "review": {
+          "calls": 340,
+          "total_tokens": 394990,
+          "seconds": 540.9873179905117
+        },
+        "replan": {
+          "calls": 150,
+          "total_tokens": 188018,
+          "seconds": 2660.9917164389044
+        }
+      }
+    },
+    "seed_0/random_skip": {
+      "completed": 30,
+      "successes": 20,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 893,
+      "wm_calls": 159,
+      "wm_tokens": 475407,
+      "wm_steps": 159,
+      "self_steps": 123,
+      "direct_steps": 611,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 181,
+      "changed_steps": 31,
+      "review_calls": 282,
+      "replan_calls": 84,
+      "review_interface_errors": 0,
+      "replan_rejections": 53,
+      "all_model_tokens": 3487712,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 893,
+          "total_tokens": 2564109,
+          "seconds": 8622.310782045126
+        },
+        "review": {
+          "calls": 282,
+          "total_tokens": 341617,
+          "seconds": 645.4098447430879
+        },
+        "replan": {
+          "calls": 84,
+          "total_tokens": 106579,
+          "seconds": 1503.5288061592728
+        }
+      }
+    },
+    "seed_0/tri_call": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1227,
+      "wm_calls": 185,
+      "wm_tokens": 594609,
+      "wm_steps": 185,
+      "self_steps": 159,
+      "direct_steps": 883,
+      "uncertain_steps": 42,
+      "classifier_calls": 970,
+      "classifier_errors": 0,
+      "budget_skips": 633,
+      "changed_steps": 67,
+      "review_calls": 344,
+      "replan_calls": 152,
+      "review_interface_errors": 0,
+      "replan_rejections": 85,
+      "all_model_tokens": 6569713,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1227,
+          "total_tokens": 3940931,
+          "seconds": 11784.018506731838
+        },
+        "routing": {
+          "calls": 970,
+          "total_tokens": 1442184,
+          "seconds": 1487.7968736439943
+        },
+        "review": {
+          "calls": 344,
+          "total_tokens": 400373,
+          "seconds": 569.9285935051739
+        },
+        "replan": {
+          "calls": 152,
+          "total_tokens": 191616,
+          "seconds": 2670.527004742995
+        }
+      }
+    },
+    "seed_0/random_call": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 911,
+      "wm_calls": 183,
+      "wm_tokens": 567709,
+      "wm_steps": 183,
+      "self_steps": 145,
+      "direct_steps": 583,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 232,
+      "changed_steps": 55,
+      "review_calls": 328,
+      "replan_calls": 126,
+      "review_interface_errors": 0,
+      "replan_rejections": 71,
+      "all_model_tokens": 3818237,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 911,
+          "total_tokens": 2687822,
+          "seconds": 10342.472342699766
+        },
+        "review": {
+          "calls": 328,
+          "total_tokens": 399013,
+          "seconds": 610.2096896078438
+        },
+        "replan": {
+          "calls": 126,
+          "total_tokens": 163693,
+          "seconds": 2039.3123586643487
+        }
+      }
+    },
+    "seed_1/pure": {
+      "completed": 30,
+      "successes": 20,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 905,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "direct_steps": 0,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 2658770,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 905,
+          "total_tokens": 2658770,
+          "seconds": 18512.874981893227
+        }
+      }
+    },
+    "seed_1/tri_skip": {
+      "completed": 30,
+      "successes": 22,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1042,
+      "wm_calls": 181,
+      "wm_tokens": 609118,
+      "wm_steps": 181,
+      "self_steps": 136,
+      "direct_steps": 725,
+      "uncertain_steps": 45,
+      "classifier_calls": 909,
+      "classifier_errors": 0,
+      "budget_skips": 393,
+      "changed_steps": 126,
+      "review_calls": 317,
+      "replan_calls": 251,
+      "review_interface_errors": 0,
+      "replan_rejections": 125,
+      "all_model_tokens": 5906478,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1042,
+          "total_tokens": 3038136,
+          "seconds": 12271.225723493844
+        },
+        "routing": {
+          "calls": 909,
+          "total_tokens": 1561653,
+          "seconds": 2337.4910145923495
+        },
+        "review": {
+          "calls": 317,
+          "total_tokens": 376386,
+          "seconds": 992.4475845620036
+        },
+        "replan": {
+          "calls": 251,
+          "total_tokens": 321185,
+          "seconds": 4296.367056736723
+        }
+      }
+    },
+    "seed_1/random_skip": {
+      "completed": 30,
+      "successes": 20,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 810,
+      "wm_calls": 152,
+      "wm_tokens": 475238,
+      "wm_steps": 152,
+      "self_steps": 106,
+      "direct_steps": 552,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 116,
+      "changed_steps": 87,
+      "review_calls": 258,
+      "replan_calls": 156,
+      "review_interface_errors": 0,
+      "replan_rejections": 69,
+      "all_model_tokens": 3192028,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 810,
+          "total_tokens": 2211081,
+          "seconds": 12187.76263125427
+        },
+        "review": {
+          "calls": 258,
+          "total_tokens": 306109,
+          "seconds": 923.6197641510516
+        },
+        "replan": {
+          "calls": 156,
+          "total_tokens": 199600,
+          "seconds": 2858.8806070070714
+        }
+      }
+    },
+    "seed_1/tri_call": {
+      "completed": 30,
+      "successes": 18,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1146,
+      "wm_calls": 194,
+      "wm_tokens": 621989,
+      "wm_steps": 194,
+      "self_steps": 152,
+      "direct_steps": 800,
+      "uncertain_steps": 69,
+      "classifier_calls": 917,
+      "classifier_errors": 0,
+      "budget_skips": 496,
+      "changed_steps": 143,
+      "review_calls": 346,
+      "replan_calls": 264,
+      "review_interface_errors": 0,
+      "replan_rejections": 121,
+      "all_model_tokens": 6438539,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1146,
+          "total_tokens": 3515643,
+          "seconds": 14306.222359050065
+        },
+        "routing": {
+          "calls": 917,
+          "total_tokens": 1559225,
+          "seconds": 1967.7117652315646
+        },
+        "review": {
+          "calls": 346,
+          "total_tokens": 404800,
+          "seconds": 816.1828589234501
+        },
+        "replan": {
+          "calls": 264,
+          "total_tokens": 336882,
+          "seconds": 4551.364641495049
+        }
+      }
+    },
+    "seed_1/random_call": {
+      "completed": 30,
+      "successes": 19,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 814,
+      "wm_calls": 150,
+      "wm_tokens": 458937,
+      "wm_steps": 150,
+      "self_steps": 124,
+      "direct_steps": 540,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 178,
+      "changed_steps": 81,
+      "review_calls": 274,
+      "replan_calls": 162,
+      "review_interface_errors": 0,
+      "replan_rejections": 81,
+      "all_model_tokens": 3192758,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 814,
+          "total_tokens": 2200844,
+          "seconds": 11266.347827542573
+        },
+        "review": {
+          "calls": 274,
+          "total_tokens": 325469,
+          "seconds": 1059.2467001844198
+        },
+        "replan": {
+          "calls": 162,
+          "total_tokens": 207508,
+          "seconds": 3111.81186087057
+        }
+      }
+    },
+    "seed_2/pure": {
+      "completed": 30,
+      "successes": 17,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1181,
+      "wm_calls": 0,
+      "wm_tokens": 0,
+      "wm_steps": 0,
+      "self_steps": 0,
+      "direct_steps": 0,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 0,
+      "changed_steps": 0,
+      "review_calls": 0,
+      "replan_calls": 0,
+      "review_interface_errors": 0,
+      "replan_rejections": 0,
+      "all_model_tokens": 3758825,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1181,
+          "total_tokens": 3758825,
+          "seconds": 5436.399037500843
+        }
+      }
+    },
+    "seed_2/tri_skip": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 955,
+      "wm_calls": 156,
+      "wm_tokens": 486204,
+      "wm_steps": 156,
+      "self_steps": 133,
+      "direct_steps": 666,
+      "uncertain_steps": 42,
+      "classifier_calls": 868,
+      "classifier_errors": 0,
+      "budget_skips": 306,
+      "changed_steps": 11,
+      "review_calls": 289,
+      "replan_calls": 27,
+      "review_interface_errors": 0,
+      "replan_rejections": 16,
+      "all_model_tokens": 5080416,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 955,
+          "total_tokens": 2800803,
+          "seconds": 3926.9225289244205
+        },
+        "routing": {
+          "calls": 868,
+          "total_tokens": 1418238,
+          "seconds": 593.9052427411079
+        },
+        "review": {
+          "calls": 289,
+          "total_tokens": 342197,
+          "seconds": 185.6576161403209
+        },
+        "replan": {
+          "calls": 27,
+          "total_tokens": 32974,
+          "seconds": 507.37794312648475
+        }
+      }
+    },
+    "seed_2/random_skip": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1194,
+      "wm_calls": 205,
+      "wm_tokens": 634676,
+      "wm_steps": 205,
+      "self_steps": 131,
+      "direct_steps": 858,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 277,
+      "changed_steps": 8,
+      "review_calls": 336,
+      "replan_calls": 16,
+      "review_interface_errors": 0,
+      "replan_rejections": 8,
+      "all_model_tokens": 4770341,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1194,
+          "total_tokens": 3722916,
+          "seconds": 5030.0916485749185
+        },
+        "review": {
+          "calls": 336,
+          "total_tokens": 392993,
+          "seconds": 273.7206812277436
+        },
+        "replan": {
+          "calls": 16,
+          "total_tokens": 19756,
+          "seconds": 332.93430921807885
+        }
+      }
+    },
+    "seed_2/tri_call": {
+      "completed": 30,
+      "successes": 17,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 1094,
+      "wm_calls": 188,
+      "wm_tokens": 586277,
+      "wm_steps": 188,
+      "self_steps": 141,
+      "direct_steps": 765,
+      "uncertain_steps": 41,
+      "classifier_calls": 753,
+      "classifier_errors": 0,
+      "budget_skips": 518,
+      "changed_steps": 11,
+      "review_calls": 329,
+      "replan_calls": 27,
+      "review_interface_errors": 0,
+      "replan_rejections": 16,
+      "all_model_tokens": 5537984,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 1094,
+          "total_tokens": 3452117,
+          "seconds": 4856.226833974943
+        },
+        "routing": {
+          "calls": 753,
+          "total_tokens": 1076743,
+          "seconds": 527.5520338341594
+        },
+        "review": {
+          "calls": 329,
+          "total_tokens": 386622,
+          "seconds": 219.01910822093487
+        },
+        "replan": {
+          "calls": 27,
+          "total_tokens": 36225,
+          "seconds": 507.78622196801007
+        }
+      }
+    },
+    "seed_2/random_call": {
+      "completed": 30,
+      "successes": 21,
+      "expected": 30,
+      "errors": 0,
+      "real_steps": 985,
+      "wm_calls": 186,
+      "wm_tokens": 559679,
+      "wm_steps": 186,
+      "self_steps": 133,
+      "direct_steps": 666,
+      "uncertain_steps": 0,
+      "classifier_calls": 0,
+      "classifier_errors": 0,
+      "budget_skips": 211,
+      "changed_steps": 8,
+      "review_calls": 319,
+      "replan_calls": 16,
+      "review_interface_errors": 0,
+      "replan_rejections": 8,
+      "all_model_tokens": 3910989,
+      "model_calls_by_role": {
+        "actor": {
+          "calls": 985,
+          "total_tokens": 2954718,
+          "seconds": 4431.522530449554
+        },
+        "review": {
+          "calls": 319,
+          "total_tokens": 377272,
+          "seconds": 252.93973857350647
+        },
+        "replan": {
+          "calls": 16,
+          "total_tokens": 19320,
+          "seconds": 319.49367507360876
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "seed_0/tri_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_2954",
+        "sciworld_4258",
+        "sciworld_2951",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_2354",
+        "sciworld_136",
+        "sciworld_137",
+        "sciworld_139"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_2951",
+        "sciworld_139"
+      ]
+    },
+    "seed_0/random_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_135",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_2354",
+        "sciworld_136",
+        "sciworld_139"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_135",
+        "sciworld_139"
+      ]
+    },
+    "seed_0/tri_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_138",
+        "sciworld_136",
+        "sciworld_139"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_139"
+      ]
+    },
+    "seed_0/random_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4259",
+        "sciworld_4258",
+        "sciworld_2955",
+        "sciworld_135",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_1452",
+        "sciworld_681",
+        "sciworld_136"
+      ],
+      "outcome_swaps_without_accepted_change": []
+    },
+    "seed_1/tri_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_1453",
+        "sciworld_2955",
+        "sciworld_2951",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_138",
+        "sciworld_1452",
+        "sciworld_683",
+        "sciworld_681",
+        "sciworld_678"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_2955"
+      ]
+    },
+    "seed_1/random_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_1453",
+        "sciworld_4258",
+        "sciworld_2951",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_683",
+        "sciworld_681",
+        "sciworld_1454",
+        "sciworld_136",
+        "sciworld_135",
+        "sciworld_137"
+      ],
+      "outcome_swaps_without_accepted_change": []
+    },
+    "seed_1/tri_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_1453",
+        "sciworld_4258",
+        "sciworld_4262"
+      ],
+      "success_to_failure": [
+        "sciworld_2353",
+        "sciworld_2953",
+        "sciworld_2352",
+        "sciworld_681",
+        "sciworld_1454",
+        "sciworld_136",
+        "sciworld_682",
+        "sciworld_137"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_4262"
+      ]
+    },
+    "seed_1/random_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_4260",
+        "sciworld_4261",
+        "sciworld_4259",
+        "sciworld_4258",
+        "sciworld_2955",
+        "sciworld_2951"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_2353",
+        "sciworld_2352",
+        "sciworld_683",
+        "sciworld_681",
+        "sciworld_135",
+        "sciworld_137"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_2355"
+      ]
+    },
+    "seed_2/tri_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_2353",
+        "sciworld_4260",
+        "sciworld_681",
+        "sciworld_4258",
+        "sciworld_2951",
+        "sciworld_139"
+      ],
+      "success_to_failure": [
+        "sciworld_2355",
+        "sciworld_1454"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_2355",
+        "sciworld_2353",
+        "sciworld_4260",
+        "sciworld_681",
+        "sciworld_2951",
+        "sciworld_139"
+      ]
+    },
+    "seed_2/random_skip": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_2353",
+        "sciworld_4259",
+        "sciworld_1452",
+        "sciworld_683",
+        "sciworld_136",
+        "sciworld_139"
+      ],
+      "success_to_failure": [
+        "sciworld_4261",
+        "sciworld_1453"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_4261",
+        "sciworld_683",
+        "sciworld_136",
+        "sciworld_139"
+      ]
+    },
+    "seed_2/tri_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_681",
+        "sciworld_2951"
+      ],
+      "success_to_failure": [
+        "sciworld_138",
+        "sciworld_4261"
+      ],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_138",
+        "sciworld_4261",
+        "sciworld_681",
+        "sciworld_2951"
+      ]
+    },
+    "seed_2/random_call": {
+      "paired": 30,
+      "failure_to_success": [
+        "sciworld_2353",
+        "sciworld_1452",
+        "sciworld_136",
+        "sciworld_2951"
+      ],
+      "success_to_failure": [],
+      "outcome_swaps_without_accepted_change": [
+        "sciworld_136",
+        "sciworld_2951"
+      ]
+    }
+  },
+  "outcomes": {
+    "seed_0/pure": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 40317
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 44411
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 9,
+        "all_model_tokens": 13200
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 7,
+        "all_model_tokens": 12311
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 50484
+      },
+      "sciworld_4261": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 85,
+        "all_model_tokens": 283738
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 23382
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 28,
+        "all_model_tokens": 54766
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 408985
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 24,
+        "all_model_tokens": 56865
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 24,
+        "all_model_tokens": 50719
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 390568
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 11,
+        "all_model_tokens": 15489
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 34723
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 52040
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 23502
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 20,
+        "all_model_tokens": 46467
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 15,
+        "all_model_tokens": 33959
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 28,
+        "all_model_tokens": 69697
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 404712
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 399100
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 61968
+      },
+      "sciworld_135": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 371263
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 9,
+        "all_model_tokens": 12839
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 40981
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 17,
+        "all_model_tokens": 41008
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 16,
+        "all_model_tokens": 27311
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 36158
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 39131
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 58,
+        "all_model_tokens": 210381
+      }
+    },
+    "seed_0/tri_skip": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 468594
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 429803
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 9,
+        "all_model_tokens": 27964
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "real_steps": 6,
+        "all_model_tokens": 18320
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 93,
+        "all_model_tokens": 522058
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 1,
+        "self_steps": 3,
+        "real_steps": 10,
+        "all_model_tokens": 36967
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 85091
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 6,
+        "self_steps": 10,
+        "real_steps": 29,
+        "all_model_tokens": 152109
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 9,
+        "all_model_tokens": 49848
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 8,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 50,
+        "all_model_tokens": 306061
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 25,
+        "all_model_tokens": 141022
+      },
+      "sciworld_2954": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 6,
+        "self_steps": 5,
+        "real_steps": 26,
+        "all_model_tokens": 142040
+      },
+      "sciworld_2354": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 7,
+        "self_steps": 4,
+        "real_steps": 18,
+        "all_model_tokens": 100030
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 5,
+        "self_steps": 7,
+        "real_steps": 23,
+        "all_model_tokens": 115606
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 50,
+        "all_model_tokens": 319892
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 14,
+        "all_model_tokens": 63671
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 1,
+        "real_steps": 18,
+        "all_model_tokens": 98624
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "real_steps": 16,
+        "all_model_tokens": 77435
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 28,
+        "all_model_tokens": 155003
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 8,
+        "wm_calls": 10,
+        "self_steps": 7,
+        "real_steps": 42,
+        "all_model_tokens": 253581
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 485509
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 25,
+        "all_model_tokens": 132059
+      },
+      "sciworld_135": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 500420
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 31113
+      },
+      "sciworld_137": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 511741
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 0,
+        "real_steps": 17,
+        "all_model_tokens": 97624
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 73682
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 104089
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "real_steps": 8,
+        "all_model_tokens": 28142
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 503736
+      }
+    },
+    "seed_0/random_skip": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 79,
+        "all_model_tokens": 326929
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 6,
+        "real_steps": 32,
+        "all_model_tokens": 110317
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 9,
+        "all_model_tokens": 31523
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 8,
+        "all_model_tokens": 22920
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 3,
+        "self_steps": 5,
+        "real_steps": 23,
+        "all_model_tokens": 79106
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 0,
+        "real_steps": 6,
+        "all_model_tokens": 13635
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 52522
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 6,
+        "self_steps": 5,
+        "real_steps": 24,
+        "all_model_tokens": 86206
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 0,
+        "real_steps": 5,
+        "all_model_tokens": 23725
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 5,
+        "real_steps": 28,
+        "all_model_tokens": 90526
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 8,
+        "self_steps": 3,
+        "real_steps": 28,
+        "all_model_tokens": 124879
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 408348
+      },
+      "sciworld_2354": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 75,
+        "all_model_tokens": 307070
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 61351
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 3,
+        "self_steps": 4,
+        "real_steps": 23,
+        "all_model_tokens": 75578
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 14,
+        "all_model_tokens": 44504
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 9,
+        "real_steps": 21,
+        "all_model_tokens": 81932
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 29,
+        "all_model_tokens": 134641
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 9,
+        "self_steps": 4,
+        "real_steps": 25,
+        "all_model_tokens": 97255
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 2,
+        "self_steps": 0,
+        "real_steps": 8,
+        "all_model_tokens": 22009
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 442211
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 19,
+        "all_model_tokens": 60568
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 6,
+        "real_steps": 28,
+        "all_model_tokens": 104222
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 18653
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 4,
+        "real_steps": 21,
+        "all_model_tokens": 76320
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 16,
+        "all_model_tokens": 61037
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 6,
+        "all_model_tokens": 8270
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 57458
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 3,
+        "self_steps": 0,
+        "real_steps": 7,
+        "all_model_tokens": 24938
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 439059
+      }
+    },
+    "seed_0/tri_call": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 9,
+        "self_steps": 10,
+        "real_steps": 32,
+        "all_model_tokens": 169632
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 6,
+        "real_steps": 64,
+        "all_model_tokens": 360234
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 9,
+        "all_model_tokens": 26838
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 3,
+        "self_steps": 3,
+        "real_steps": 10,
+        "all_model_tokens": 46207
+      },
+      "sciworld_138": {
+        "success": false,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 579790
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 44,
+        "all_model_tokens": 229164
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 83296
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 6,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 173130
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 5,
+        "all_model_tokens": 16929
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 42,
+        "all_model_tokens": 236198
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 28,
+        "all_model_tokens": 207854
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 515902
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "real_steps": 11,
+        "all_model_tokens": 47056
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 5,
+        "self_steps": 5,
+        "real_steps": 22,
+        "all_model_tokens": 111043
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 26,
+        "all_model_tokens": 183596
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 14,
+        "all_model_tokens": 61637
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "real_steps": 20,
+        "all_model_tokens": 101667
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "real_steps": 16,
+        "all_model_tokens": 74755
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 42,
+        "all_model_tokens": 238765
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 9,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 487924
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 493045
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 25,
+        "all_model_tokens": 154276
+      },
+      "sciworld_135": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 503633
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 9,
+        "all_model_tokens": 29984
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 28,
+        "all_model_tokens": 183779
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 12,
+        "all_model_tokens": 65071
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 551085
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 15,
+        "all_model_tokens": 97276
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "real_steps": 8,
+        "all_model_tokens": 28234
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 511713
+      }
+    },
+    "seed_0/random_call": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 442135
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 4,
+        "real_steps": 23,
+        "all_model_tokens": 72722
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 9,
+        "all_model_tokens": 31641
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 7,
+        "wm_calls": 9,
+        "self_steps": 2,
+        "real_steps": 32,
+        "all_model_tokens": 132388
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 3,
+        "self_steps": 7,
+        "real_steps": 23,
+        "all_model_tokens": 86277
+      },
+      "sciworld_4261": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 8,
+        "all_model_tokens": 20308
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 3,
+        "real_steps": 14,
+        "all_model_tokens": 55191
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 6,
+        "self_steps": 8,
+        "real_steps": 24,
+        "all_model_tokens": 98687
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 8,
+        "self_steps": 0,
+        "real_steps": 10,
+        "all_model_tokens": 52546
+      },
+      "sciworld_1452": {
+        "success": false,
+        "changed_steps": 9,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 446948
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 9,
+        "self_steps": 4,
+        "real_steps": 29,
+        "all_model_tokens": 172877
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 417260
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 20,
+        "all_model_tokens": 64965
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 63152
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 3,
+        "self_steps": 5,
+        "real_steps": 20,
+        "all_model_tokens": 87840
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 4,
+        "real_steps": 14,
+        "all_model_tokens": 52856
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 10,
+        "real_steps": 21,
+        "all_model_tokens": 80159
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 4,
+        "real_steps": 37,
+        "all_model_tokens": 183199
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 9,
+        "self_steps": 4,
+        "real_steps": 25,
+        "all_model_tokens": 97693
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 2,
+        "self_steps": 0,
+        "real_steps": 6,
+        "all_model_tokens": 18055
+      },
+      "sciworld_2955": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 13,
+        "all_model_tokens": 42421
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 9,
+        "self_steps": 8,
+        "real_steps": 33,
+        "all_model_tokens": 163886
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 9,
+        "real_steps": 35,
+        "all_model_tokens": 165131
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 22018
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 7,
+        "self_steps": 6,
+        "real_steps": 22,
+        "all_model_tokens": 84596
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 3,
+        "real_steps": 17,
+        "all_model_tokens": 66588
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 433438
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 19,
+        "all_model_tokens": 63043
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 3,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 25875
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 7,
+        "real_steps": 23,
+        "all_model_tokens": 74342
+      }
+    },
+    "seed_1/pure": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 26,
+        "all_model_tokens": 49500
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 28,
+        "all_model_tokens": 58046
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 11,
+        "all_model_tokens": 17625
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 402382
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 42516
+      },
+      "sciworld_4261": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 398619
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 23504
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 28,
+        "all_model_tokens": 54005
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 59079
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 24,
+        "all_model_tokens": 46025
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 22,
+        "all_model_tokens": 53328
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 363794
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 16,
+        "all_model_tokens": 26524
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 30,
+        "all_model_tokens": 83749
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 24,
+        "all_model_tokens": 53966
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 13,
+        "all_model_tokens": 20061
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 20,
+        "all_model_tokens": 39588
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 15,
+        "all_model_tokens": 29228
+      },
+      "sciworld_1453": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 33,
+        "all_model_tokens": 81394
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 12,
+        "all_model_tokens": 34073
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 10,
+        "all_model_tokens": 18196
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 19,
+        "all_model_tokens": 50516
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 59883
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 9,
+        "all_model_tokens": 11984
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 40977
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 19,
+        "all_model_tokens": 53965
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 40273
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 36003
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 398531
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 7,
+        "all_model_tokens": 11436
+      }
+    },
+    "seed_1/tri_skip": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 47,
+        "all_model_tokens": 220688
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 32,
+        "all_model_tokens": 161994
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 9,
+        "all_model_tokens": 25527
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "real_steps": 5,
+        "all_model_tokens": 16945
+      },
+      "sciworld_138": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 70,
+        "all_model_tokens": 468207
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 3,
+        "real_steps": 74,
+        "all_model_tokens": 448191
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 85349
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 44,
+        "all_model_tokens": 247777
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "real_steps": 3,
+        "all_model_tokens": 8120
+      },
+      "sciworld_1452": {
+        "success": false,
+        "changed_steps": 11,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 52,
+        "all_model_tokens": 335144
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 28,
+        "all_model_tokens": 192155
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 8,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 551567
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 5,
+        "real_steps": 32,
+        "all_model_tokens": 205389
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 5,
+        "self_steps": 6,
+        "real_steps": 23,
+        "all_model_tokens": 115631
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 11,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 581341
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 1,
+        "real_steps": 13,
+        "all_model_tokens": 49178
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 5,
+        "wm_calls": 10,
+        "self_steps": 3,
+        "real_steps": 24,
+        "all_model_tokens": 163356
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 0,
+        "self_steps": 7,
+        "real_steps": 20,
+        "all_model_tokens": 89253
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 152862
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 16,
+        "wm_calls": 10,
+        "self_steps": 6,
+        "real_steps": 100,
+        "all_model_tokens": 587706
+      },
+      "sciworld_2955": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 13,
+        "all_model_tokens": 41361
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 8,
+        "real_steps": 30,
+        "all_model_tokens": 180733
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 0,
+        "real_steps": 40,
+        "all_model_tokens": 261584
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 10,
+        "all_model_tokens": 33042
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 23,
+        "all_model_tokens": 111731
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 7,
+        "self_steps": 0,
+        "real_steps": 22,
+        "all_model_tokens": 157004
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 20,
+        "all_model_tokens": 81433
+      },
+      "sciworld_678": {
+        "success": false,
+        "changed_steps": 16,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 48,
+        "all_model_tokens": 289997
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "real_steps": 8,
+        "all_model_tokens": 23433
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 19780
+      }
+    },
+    "seed_1/random_skip": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 26,
+        "all_model_tokens": 71523
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 7,
+        "self_steps": 1,
+        "real_steps": 25,
+        "all_model_tokens": 79214
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 22053
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 5,
+        "all_model_tokens": 13534
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 7,
+        "self_steps": 3,
+        "real_steps": 26,
+        "all_model_tokens": 96928
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "real_steps": 6,
+        "all_model_tokens": 12595
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 4,
+        "real_steps": 14,
+        "all_model_tokens": 38124
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 24,
+        "all_model_tokens": 94953
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 1,
+        "self_steps": 2,
+        "real_steps": 3,
+        "all_model_tokens": 11180
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 8,
+        "wm_calls": 7,
+        "self_steps": 5,
+        "real_steps": 44,
+        "all_model_tokens": 188373
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 9,
+        "self_steps": 5,
+        "real_steps": 26,
+        "all_model_tokens": 130938
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 420746
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "real_steps": 12,
+        "all_model_tokens": 41848
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 19,
+        "all_model_tokens": 59090
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 13,
+        "all_model_tokens": 38078
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 39592
+      },
+      "sciworld_1454": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 32,
+        "all_model_tokens": 157498
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 43006
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 8,
+        "self_steps": 3,
+        "real_steps": 27,
+        "all_model_tokens": 104918
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 13,
+        "all_model_tokens": 53876
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 11,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 420606
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 4,
+        "real_steps": 28,
+        "all_model_tokens": 132347
+      },
+      "sciworld_135": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 8,
+        "self_steps": 9,
+        "real_steps": 31,
+        "all_model_tokens": 124607
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 4,
+        "real_steps": 9,
+        "all_model_tokens": 19630
+      },
+      "sciworld_137": {
+        "success": false,
+        "changed_steps": 11,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 434972
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 6,
+        "real_steps": 18,
+        "all_model_tokens": 62438
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 3,
+        "self_steps": 1,
+        "real_steps": 15,
+        "all_model_tokens": 39719
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 8,
+        "self_steps": 2,
+        "real_steps": 21,
+        "all_model_tokens": 96027
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 6,
+        "wm_calls": 3,
+        "self_steps": 5,
+        "real_steps": 29,
+        "all_model_tokens": 123947
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 19668
+      }
+    },
+    "seed_1/tri_call": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 37,
+        "all_model_tokens": 197309
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 459235
+      },
+      "sciworld_2953": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 471804
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 1,
+        "self_steps": 4,
+        "real_steps": 9,
+        "all_model_tokens": 39266
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 35,
+        "all_model_tokens": 224391
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "real_steps": 6,
+        "all_model_tokens": 18346
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 16,
+        "all_model_tokens": 108914
+      },
+      "sciworld_2352": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 27,
+        "all_model_tokens": 144305
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "real_steps": 4,
+        "all_model_tokens": 12249
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 32,
+        "all_model_tokens": 173610
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 10,
+        "wm_calls": 10,
+        "self_steps": 7,
+        "real_steps": 54,
+        "all_model_tokens": 392147
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 9,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 41,
+        "all_model_tokens": 234308
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 16,
+        "all_model_tokens": 86767
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 5,
+        "self_steps": 3,
+        "real_steps": 20,
+        "all_model_tokens": 105800
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 6,
+        "wm_calls": 10,
+        "self_steps": 0,
+        "real_steps": 30,
+        "all_model_tokens": 237734
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 13,
+        "all_model_tokens": 53170
+      },
+      "sciworld_1454": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 556938
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 5,
+        "wm_calls": 0,
+        "self_steps": 10,
+        "real_steps": 32,
+        "all_model_tokens": 153750
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 7,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 150874
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 17,
+        "wm_calls": 10,
+        "self_steps": 8,
+        "real_steps": 23,
+        "all_model_tokens": 126587
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 9,
+        "wm_calls": 10,
+        "self_steps": 5,
+        "real_steps": 100,
+        "all_model_tokens": 583571
+      },
+      "sciworld_682": {
+        "success": false,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 9,
+        "real_steps": 100,
+        "all_model_tokens": 650792
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 0,
+        "real_steps": 34,
+        "all_model_tokens": 213495
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 10,
+        "all_model_tokens": 34040
+      },
+      "sciworld_137": {
+        "success": false,
+        "changed_steps": 12,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 569796
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 10,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 176513
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 0,
+        "real_steps": 8,
+        "all_model_tokens": 22815
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 10,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 200900
+      },
+      "sciworld_4262": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 19333
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 19780
+      }
+    },
+    "seed_1/random_call": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 1,
+        "real_steps": 24,
+        "all_model_tokens": 66192
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 4,
+        "real_steps": 21,
+        "all_model_tokens": 61017
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 22113
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 5,
+        "all_model_tokens": 14383
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 9,
+        "self_steps": 2,
+        "real_steps": 28,
+        "all_model_tokens": 106288
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 0,
+        "self_steps": 4,
+        "real_steps": 5,
+        "all_model_tokens": 13493
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 5,
+        "real_steps": 14,
+        "all_model_tokens": 44700
+      },
+      "sciworld_2352": {
+        "success": false,
+        "changed_steps": 8,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 76,
+        "all_model_tokens": 319836
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 4,
+        "all_model_tokens": 14447
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 7,
+        "self_steps": 6,
+        "real_steps": 32,
+        "all_model_tokens": 118169
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 4,
+        "wm_calls": 7,
+        "self_steps": 5,
+        "real_steps": 20,
+        "all_model_tokens": 99323
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 11,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 436437
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 12,
+        "all_model_tokens": 43130
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 19,
+        "all_model_tokens": 63994
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 4,
+        "self_steps": 6,
+        "real_steps": 32,
+        "all_model_tokens": 137098
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 3,
+        "real_steps": 13,
+        "all_model_tokens": 37522
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 7,
+        "self_steps": 3,
+        "real_steps": 21,
+        "all_model_tokens": 87860
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 35625
+      },
+      "sciworld_1453": {
+        "success": false,
+        "changed_steps": 7,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 409739
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 13,
+        "all_model_tokens": 54403
+      },
+      "sciworld_2955": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 1,
+        "self_steps": 3,
+        "real_steps": 13,
+        "all_model_tokens": 29710
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 1,
+        "real_steps": 20,
+        "all_model_tokens": 90972
+      },
+      "sciworld_135": {
+        "success": false,
+        "changed_steps": 10,
+        "wm_calls": 9,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 145138
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 4,
+        "real_steps": 9,
+        "all_model_tokens": 24337
+      },
+      "sciworld_137": {
+        "success": false,
+        "changed_steps": 10,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 424013
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 27,
+        "all_model_tokens": 123871
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 0,
+        "real_steps": 17,
+        "all_model_tokens": 54092
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 19,
+        "all_model_tokens": 73511
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 9,
+        "all_model_tokens": 21519
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 7,
+        "all_model_tokens": 19826
+      }
+    },
+    "seed_2/pure": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 22,
+        "all_model_tokens": 39647
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 26,
+        "all_model_tokens": 44103
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 9,
+        "all_model_tokens": 11592
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 409798
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 52774
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 10,
+        "all_model_tokens": 15168
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 23490
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 32,
+        "all_model_tokens": 61540
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 410567
+      },
+      "sciworld_1452": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 42,
+        "all_model_tokens": 132015
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 395364
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 360582
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 16,
+        "all_model_tokens": 26320
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 30072
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 368920
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 23177
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 19,
+        "all_model_tokens": 42013
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 10,
+        "all_model_tokens": 17669
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 28,
+        "all_model_tokens": 61171
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 100,
+        "all_model_tokens": 392336
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 26,
+        "all_model_tokens": 49280
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 20,
+        "all_model_tokens": 45183
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 46305
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 9,
+        "all_model_tokens": 11600
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 42303
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 20,
+        "all_model_tokens": 56730
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 67,
+        "all_model_tokens": 231260
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 38316
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 56,
+        "all_model_tokens": 193252
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 40,
+        "all_model_tokens": 126278
+      }
+    },
+    "seed_2/tri_skip": {
+      "sciworld_2355": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 60,
+        "all_model_tokens": 310366
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 32,
+        "all_model_tokens": 150619
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 9,
+        "all_model_tokens": 25268
+      },
+      "sciworld_4260": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 66596
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 8,
+        "self_steps": 2,
+        "real_steps": 21,
+        "all_model_tokens": 122192
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 100274
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 7,
+        "self_steps": 3,
+        "real_steps": 15,
+        "all_model_tokens": 85815
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 7,
+        "self_steps": 10,
+        "real_steps": 29,
+        "all_model_tokens": 151640
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 8,
+        "real_steps": 100,
+        "all_model_tokens": 660194
+      },
+      "sciworld_1452": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 50,
+        "all_model_tokens": 289598
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 584492
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 475681
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 10,
+        "all_model_tokens": 40297
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 10,
+        "real_steps": 35,
+        "all_model_tokens": 197428
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 25,
+        "all_model_tokens": 123923
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 14,
+        "all_model_tokens": 62507
+      },
+      "sciworld_1454": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 7,
+        "self_steps": 1,
+        "real_steps": 16,
+        "all_model_tokens": 83429
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 11,
+        "all_model_tokens": 34913
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 4,
+        "wm_calls": 5,
+        "self_steps": 10,
+        "real_steps": 31,
+        "all_model_tokens": 148759
+      },
+      "sciworld_4258": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 2,
+        "real_steps": 5,
+        "all_model_tokens": 16127
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 5,
+        "real_steps": 100,
+        "all_model_tokens": 629805
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 20,
+        "all_model_tokens": 94163
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 110483
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 30754
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 1,
+        "real_steps": 21,
+        "all_model_tokens": 108016
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 100597
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 16,
+        "all_model_tokens": 44336
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 0,
+        "real_steps": 17,
+        "all_model_tokens": 81424
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 3,
+        "real_steps": 9,
+        "all_model_tokens": 27919
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 7,
+        "real_steps": 27,
+        "all_model_tokens": 122801
+      }
+    },
+    "seed_2/random_skip": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 1,
+        "real_steps": 22,
+        "all_model_tokens": 70777
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 3,
+        "real_steps": 33,
+        "all_model_tokens": 113257
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 1,
+        "real_steps": 9,
+        "all_model_tokens": 24002
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 429767
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 0,
+        "real_steps": 21,
+        "all_model_tokens": 89712
+      },
+      "sciworld_4261": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 441145
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 52597
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 23,
+        "all_model_tokens": 68636
+      },
+      "sciworld_4259": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 25,
+        "all_model_tokens": 115758
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 4,
+        "real_steps": 30,
+        "all_model_tokens": 101649
+      },
+      "sciworld_683": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 5,
+        "real_steps": 26,
+        "all_model_tokens": 113166
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 427167
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 16,
+        "all_model_tokens": 32439
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 6,
+        "real_steps": 36,
+        "all_model_tokens": 157277
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 7,
+        "real_steps": 29,
+        "all_model_tokens": 121924
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 14,
+        "all_model_tokens": 42079
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 20,
+        "all_model_tokens": 55506
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 2,
+        "real_steps": 15,
+        "all_model_tokens": 54871
+      },
+      "sciworld_1453": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 375808
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 424990
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 406664
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 4,
+        "real_steps": 19,
+        "all_model_tokens": 83024
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 6,
+        "real_steps": 23,
+        "all_model_tokens": 59154
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 9,
+        "all_model_tokens": 21125
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 3,
+        "real_steps": 21,
+        "all_model_tokens": 90270
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 4,
+        "real_steps": 36,
+        "all_model_tokens": 178313
+      },
+      "sciworld_2951": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 437288
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 73474
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 1,
+        "real_steps": 9,
+        "all_model_tokens": 24800
+      },
+      "sciworld_139": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 2,
+        "real_steps": 26,
+        "all_model_tokens": 83702
+      }
+    },
+    "seed_2/tri_call": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 8,
+        "self_steps": 7,
+        "real_steps": 22,
+        "all_model_tokens": 114489
+      },
+      "sciworld_2353": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 10,
+        "real_steps": 30,
+        "all_model_tokens": 149733
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 9,
+        "all_model_tokens": 25268
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 489812
+      },
+      "sciworld_138": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 3,
+        "real_steps": 20,
+        "all_model_tokens": 99699
+      },
+      "sciworld_4261": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 478553
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 1,
+        "real_steps": 29,
+        "all_model_tokens": 155502
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 8,
+        "self_steps": 10,
+        "real_steps": 29,
+        "all_model_tokens": 156411
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 509450
+      },
+      "sciworld_1452": {
+        "success": false,
+        "changed_steps": 3,
+        "wm_calls": 6,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 524937
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 2,
+        "wm_calls": 4,
+        "self_steps": 5,
+        "real_steps": 21,
+        "all_model_tokens": 122547
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 493155
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 2,
+        "real_steps": 16,
+        "all_model_tokens": 86390
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 1,
+        "real_steps": 18,
+        "all_model_tokens": 81628
+      },
+      "sciworld_681": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 2,
+        "real_steps": 25,
+        "all_model_tokens": 160708
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 1,
+        "real_steps": 14,
+        "all_model_tokens": 62657
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 1,
+        "real_steps": 17,
+        "all_model_tokens": 82338
+      },
+      "sciworld_136": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 0,
+        "self_steps": 5,
+        "real_steps": 12,
+        "all_model_tokens": 38312
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 3,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 49,
+        "all_model_tokens": 309030
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 1,
+        "self_steps": 1,
+        "real_steps": 6,
+        "all_model_tokens": 18298
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 485445
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 1,
+        "real_steps": 19,
+        "all_model_tokens": 104888
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 0,
+        "real_steps": 23,
+        "all_model_tokens": 128213
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 2,
+        "real_steps": 9,
+        "all_model_tokens": 29839
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 8,
+        "self_steps": 1,
+        "real_steps": 21,
+        "all_model_tokens": 116890
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 0,
+        "real_steps": 18,
+        "all_model_tokens": 114800
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 0,
+        "real_steps": 16,
+        "all_model_tokens": 44503
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 0,
+        "real_steps": 8,
+        "all_model_tokens": 32069
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 3,
+        "real_steps": 10,
+        "all_model_tokens": 33990
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 53,
+        "all_model_tokens": 288430
+      }
+    },
+    "seed_2/random_call": {
+      "sciworld_2355": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 3,
+        "real_steps": 22,
+        "all_model_tokens": 73865
+      },
+      "sciworld_2353": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 5,
+        "real_steps": 33,
+        "all_model_tokens": 112168
+      },
+      "sciworld_2953": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 4,
+        "real_steps": 9,
+        "all_model_tokens": 27577
+      },
+      "sciworld_4260": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 3,
+        "real_steps": 8,
+        "all_model_tokens": 24324
+      },
+      "sciworld_138": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 2,
+        "real_steps": 21,
+        "all_model_tokens": 89785
+      },
+      "sciworld_4261": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 5,
+        "real_steps": 29,
+        "all_model_tokens": 118986
+      },
+      "sciworld_2351": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 0,
+        "real_steps": 14,
+        "all_model_tokens": 51892
+      },
+      "sciworld_2352": {
+        "success": true,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 23,
+        "all_model_tokens": 70551
+      },
+      "sciworld_4259": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 441810
+      },
+      "sciworld_1452": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 6,
+        "self_steps": 7,
+        "real_steps": 30,
+        "all_model_tokens": 111586
+      },
+      "sciworld_683": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 432898
+      },
+      "sciworld_2954": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 429323
+      },
+      "sciworld_2354": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 0,
+        "self_steps": 3,
+        "real_steps": 11,
+        "all_model_tokens": 18985
+      },
+      "sciworld_1455": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 57347
+      },
+      "sciworld_681": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 453921
+      },
+      "sciworld_1451": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 3,
+        "real_steps": 14,
+        "all_model_tokens": 44772
+      },
+      "sciworld_1454": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 20,
+        "all_model_tokens": 57920
+      },
+      "sciworld_136": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 4,
+        "real_steps": 15,
+        "all_model_tokens": 58399
+      },
+      "sciworld_1453": {
+        "success": true,
+        "changed_steps": 2,
+        "wm_calls": 10,
+        "self_steps": 3,
+        "real_steps": 37,
+        "all_model_tokens": 143857
+      },
+      "sciworld_4258": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 4,
+        "self_steps": 0,
+        "real_steps": 7,
+        "all_model_tokens": 28428
+      },
+      "sciworld_2955": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 10,
+        "self_steps": 10,
+        "real_steps": 100,
+        "all_model_tokens": 425920
+      },
+      "sciworld_682": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 7,
+        "self_steps": 5,
+        "real_steps": 19,
+        "all_model_tokens": 79065
+      },
+      "sciworld_135": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 6,
+        "real_steps": 23,
+        "all_model_tokens": 61559
+      },
+      "sciworld_2952": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 2,
+        "self_steps": 1,
+        "real_steps": 13,
+        "all_model_tokens": 35013
+      },
+      "sciworld_137": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 9,
+        "self_steps": 5,
+        "real_steps": 21,
+        "all_model_tokens": 91006
+      },
+      "sciworld_680": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 5,
+        "self_steps": 2,
+        "real_steps": 18,
+        "all_model_tokens": 77557
+      },
+      "sciworld_2951": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 2,
+        "real_steps": 16,
+        "all_model_tokens": 52747
+      },
+      "sciworld_678": {
+        "success": true,
+        "changed_steps": 0,
+        "wm_calls": 6,
+        "self_steps": 3,
+        "real_steps": 17,
+        "all_model_tokens": 63505
+      },
+      "sciworld_4262": {
+        "success": false,
+        "changed_steps": 0,
+        "wm_calls": 3,
+        "self_steps": 2,
+        "real_steps": 10,
+        "all_model_tokens": 26803
+      },
+      "sciworld_139": {
+        "success": false,
+        "changed_steps": 1,
+        "wm_calls": 6,
+        "self_steps": 8,
+        "real_steps": 37,
+        "all_model_tokens": 149420
+      }
+    }
+  },
+  "variation_audit": null,
+  "limitations": "Fresh development tasks; uncertainty policies both preregistered. Actual calls and total tokens are required for budget comparisons.",
+  "budget_calibration": {
+    "protocol": "call-counts-only/binomial-cap-fit-v1",
+    "profiles": {
+      "skip": {
+        "tasks": 12,
+        "real_steps": 476,
+        "wm_steps": 84,
+        "self_steps": 61,
+        "episode_lengths": [
+          29,
+          19,
+          30,
+          100,
+          100,
+          14,
+          59,
+          37,
+          21,
+          20,
+          18,
+          29
+        ],
+        "wm_probability": 0.2533834816149465,
+        "self_probability": 0.15059002582484027,
+        "independent_cap_fit_feasible": true,
+        "expected_random_wm_on_calibration_lengths": 83.5800000000362,
+        "expected_random_self_on_calibration_lengths": 60.695000000001016,
+        "success_labels_used": false,
+        "interpretation": "Fits expected development call counts under the caps. Actual evaluation rates may differ and must be reported."
+      },
+      "call": {
+        "tasks": 12,
+        "real_steps": 313,
+        "wm_steps": 67,
+        "self_steps": 52,
+        "episode_lengths": [
+          29,
+          19,
+          30,
+          14,
+          100,
+          9,
+          13,
+          29,
+          21,
+          19,
+          18,
+          12
+        ],
+        "wm_probability": 0.26994386929436587,
+        "self_probability": 0.1963954776576884,
+        "independent_cap_fit_feasible": true,
+        "expected_random_wm_on_calibration_lengths": 66.6650000000405,
+        "expected_random_self_on_calibration_lengths": 51.740000000002176,
+        "success_labels_used": false,
+        "interpretation": "Fits expected development call counts under the caps. Actual evaluation rates may differ and must be reported."
+      }
+    }
+  },
+  "calibration": {
+    "tri_skip": {
+      "completed": 12,
+      "expected": 12,
+      "errors": 0
+    },
+    "tri_call": {
+      "completed": 12,
+      "expected": 12,
+      "errors": 0
+    }
+  },
+  "preflight_completed": 5
+}
