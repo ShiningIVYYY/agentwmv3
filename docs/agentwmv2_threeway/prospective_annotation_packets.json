@@ -1,4 +1,687 @@
 {
-  "status": "not yet collected and frozen",
-  "states": []
+  "labels": "unannotated",
+  "criteria": "Known facts suffice / unresolved future consequence changes preferred action / uncertain. Need and forecast availability are separate questions.",
+  "states": [
+    {
+      "state_id": "prospective_001",
+      "task": "Your task is to determine if aluminum foil is electrically conductive. The aluminum foil is located around the workshop. First, focus on the aluminum foil. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box.",
+      "current_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\tA aluminum foil\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta green box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a orange wire, a red wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "connect battery anode to red wire terminal 1",
+      "executed_history": [
+        {
+          "action": "open door to kitchen",
+          "observation": "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta picture\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You move to the kitchen.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to workshop",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to workshop",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the workshop."
+        },
+        {
+          "action": "pick up aluminum foil",
+          "observation": "You move to the workshop.",
+          "next_observation": "You move the aluminum foil to the inventory."
+        },
+        {
+          "action": "focus on aluminum foil",
+          "observation": "You move the aluminum foil to the inventory.",
+          "next_observation": "You focus on the aluminum foil."
+        },
+        {
+          "action": "drop aluminum foil",
+          "observation": "You focus on the aluminum foil.",
+          "next_observation": "You move the aluminum foil to the workshop."
+        },
+        {
+          "action": "look around",
+          "observation": "You move the aluminum foil to the workshop.",
+          "next_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\tA aluminum foil\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta green box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a orange wire, a red wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_002",
+      "task": "Your task is to determine if aluminum foil is electrically conductive. The aluminum foil is located around the workshop. First, focus on the aluminum foil. If it is electrically conductive, place it in the blue box. If it is electrically nonconductive, place it in the orange box.",
+      "current_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\tA aluminum foil\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta orange box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a red light bulb, which is off, a red wire, a switch, which is off, a yellow light bulb, which is off, a yellow wire.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "connect battery anode to yellow wire terminal 1",
+      "executed_history": [
+        {
+          "action": "open door to hallway",
+          "observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta book shelf (containing A book (Frankenstein) titled Frankenstein by Mary Wollstonecraft Shelley)\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta painting\nYou also see:\n\tA door to the hallway (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to workshop",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to workshop",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the workshop."
+        },
+        {
+          "action": "pick up aluminum foil",
+          "observation": "You move to the workshop.",
+          "next_observation": "You move the aluminum foil to the inventory."
+        },
+        {
+          "action": "focus on aluminum foil",
+          "observation": "You move the aluminum foil to the inventory.",
+          "next_observation": "You focus on the aluminum foil."
+        },
+        {
+          "action": "drop aluminum foil",
+          "observation": "You focus on the aluminum foil.",
+          "next_observation": "You move the aluminum foil to the workshop."
+        },
+        {
+          "action": "look around",
+          "observation": "You move the aluminum foil to the workshop.",
+          "next_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\tA aluminum foil\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta orange box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a red light bulb, which is off, a red wire, a switch, which is off, a yellow light bulb, which is off, a yellow wire.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_003",
+      "task": "Your task is to determine if unknown substance B is electrically conductive. The unknown substance B is located around the workshop. First, focus on the unknown substance B. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box.",
+      "current_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta green box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a orange wire, a red wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \n\tunknown substance B\nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "connect battery anode to red wire terminal 1",
+      "executed_history": [
+        {
+          "action": "open door to kitchen",
+          "observation": "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta picture\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You move to the kitchen.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to workshop",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to workshop",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the workshop."
+        },
+        {
+          "action": "pick up unknown substance",
+          "observation": "You move to the workshop.",
+          "next_observation": "You move the unknown substance B to the inventory."
+        },
+        {
+          "action": "focus on unknown substance",
+          "observation": "You move the unknown substance B to the inventory.",
+          "next_observation": "You focus on the unknown substance B."
+        },
+        {
+          "action": "drop unknown substance",
+          "observation": "You focus on the unknown substance B.",
+          "next_observation": "You move the unknown substance B to the workshop."
+        },
+        {
+          "action": "look around",
+          "observation": "You move the unknown substance B to the workshop.",
+          "next_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta green box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a orange wire, a red wire, a switch, which is off, a violet light bulb, which is off, a yellow light bulb, which is off.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \n\tunknown substance B\nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_004",
+      "task": "Your task is to determine if unknown substance B is electrically conductive. The unknown substance B is located around the workshop. First, focus on the unknown substance B. If it is electrically conductive, place it in the blue box. If it is electrically nonconductive, place it in the orange box.",
+      "current_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta orange box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a red light bulb, which is off, a red wire, a switch, which is off, a yellow light bulb, which is off, a yellow wire.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \n\tunknown substance B\nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "connect battery anode to green wire terminal 1",
+      "executed_history": [
+        {
+          "action": "open door to hallway",
+          "observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta book shelf (containing A book (Frankenstein) titled Frankenstein by Mary Wollstonecraft Shelley)\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta painting\nYou also see:\n\tA door to the hallway (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to workshop",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to workshop",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the workshop."
+        },
+        {
+          "action": "pick up unknown substance",
+          "observation": "You move to the workshop.",
+          "next_observation": "You move the unknown substance B to the inventory."
+        },
+        {
+          "action": "focus on unknown substance",
+          "observation": "You move the unknown substance B to the inventory.",
+          "next_observation": "You focus on the unknown substance B."
+        },
+        {
+          "action": "drop unknown substance",
+          "observation": "You focus on the unknown substance B.",
+          "next_observation": "You move the unknown substance B to the workshop."
+        },
+        {
+          "action": "look around",
+          "observation": "You move the unknown substance B to the workshop.",
+          "next_observation": "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta electric buzzer, which is off\n\ta orange box (containing nothing)\n\ta table. On the table is: a battery, a green wire, a orange light bulb, which is off, a red light bulb, which is off, a red wire, a switch, which is off, a yellow light bulb, which is off, a yellow wire.\n\ta ultra low temperature freezer. The ultra low temperature freezer door is closed. \n\tunknown substance B\nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_005",
+      "task": "Your task is to measure the temperature of metal fork, which is located around the bedroom. First, focus on the thermometer. Next, focus on the metal fork. If the metal fork temperature is above 50.0 degrees celsius, place it in the blue box. If the metal fork temperature is below 50.0 degrees celsius, place it in the orange box. The boxes are located around the bedroom.",
+      "current_observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta blue box (containing nothing)\n\ta closet. The closet door is closed. \n\ta orange box (containing nothing)\n\ta painting\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "use thermometer in inventory on metal fork in inventory",
+      "executed_history": [
+        {
+          "action": "open door to kitchen",
+          "observation": "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta picture\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the kitchen.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is open)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)"
+        },
+        {
+          "action": "pick up thermometer",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is open)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+          "next_observation": "You move the thermometer to the inventory."
+        },
+        {
+          "action": "focus on thermometer in inventory",
+          "observation": "You move the thermometer to the inventory.",
+          "next_observation": "You focus on the thermometer."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You focus on the thermometer.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to bedroom",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to bedroom",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the bedroom."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the bedroom.",
+          "next_observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta blue box (containing nothing)\n\ta closet. The closet door is closed. \n\tA metal fork\n\ta orange box (containing nothing)\n\ta painting\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the hallway (that is open)"
+        },
+        {
+          "action": "pick up metal fork",
+          "observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta blue box (containing nothing)\n\ta closet. The closet door is closed. \n\tA metal fork\n\ta orange box (containing nothing)\n\ta painting\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the hallway (that is open)",
+          "next_observation": "You move the metal fork to the inventory."
+        },
+        {
+          "action": "focus on metal fork in inventory",
+          "observation": "You move the metal fork to the inventory.",
+          "next_observation": "You focus on the metal fork."
+        },
+        {
+          "action": "look around",
+          "observation": "You focus on the metal fork.",
+          "next_observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta blue box (containing nothing)\n\ta closet. The closet door is closed. \n\ta orange box (containing nothing)\n\ta painting\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_006",
+      "task": "Your task is to measure the temperature of metal fork, which is located around the bedroom. First, focus on the thermometer. Next, focus on the metal fork. If the metal fork temperature is above 0.0 degrees celsius, place it in the orange box. If the metal fork temperature is below 0.0 degrees celsius, place it in the yellow box. The boxes are located around the living room.",
+      "current_observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta book shelf (containing A book (Frankenstein) titled Frankenstein by Mary Wollstonecraft Shelley)\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta orange box (containing nothing)\n\ta painting\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the hallway (that is open)",
+      "proposed_action": "use thermometer in inventory on metal fork in inventory",
+      "executed_history": [
+        {
+          "action": "go to bedroom",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the bedroom."
+        },
+        {
+          "action": "pick up metal fork",
+          "observation": "You move to the bedroom.",
+          "next_observation": "You move the metal fork to the inventory."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You move the metal fork to the inventory.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to kitchen",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the kitchen.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)"
+        },
+        {
+          "action": "pick up thermometer",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+          "next_observation": "You move the thermometer to the inventory."
+        },
+        {
+          "action": "focus on thermometer in inventory",
+          "observation": "You move the thermometer to the inventory.",
+          "next_observation": "You focus on the thermometer."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You focus on the thermometer.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to bedroom",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to bedroom",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the bedroom."
+        },
+        {
+          "action": "focus on metal fork in inventory",
+          "observation": "You move to the bedroom.",
+          "next_observation": "You focus on the metal fork."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "You focus on the metal fork.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to living room",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to living room",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the living room."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the living room.",
+          "next_observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta book shelf (containing A book (Frankenstein) titled Frankenstein by Mary Wollstonecraft Shelley)\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta orange box (containing nothing)\n\ta painting\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the hallway (that is open)"
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_007",
+      "task": "Your task is to measure the melting point of gallium, which is located around the kitchen. First, focus on the thermometer. Next, focus on the gallium. If the melting point of gallium is above 10.0 degrees celsius, focus on the yellow box. If the melting point of gallium is below 10.0 degrees celsius, focus on the purple box. The boxes are located around the kitchen.",
+      "current_observation": "You move the metal pot to the stove.",
+      "proposed_action": "activate stove",
+      "executed_history": [
+        {
+          "action": "open door to hallway",
+          "observation": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to kitchen",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the kitchen.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta purple box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\n\ta tin cup (containing a substance called gallium)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)"
+        },
+        {
+          "action": "pick up thermometer",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta purple box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\n\ta tin cup (containing a substance called gallium)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+          "next_observation": "You move the thermometer to the inventory."
+        },
+        {
+          "action": "focus on thermometer in inventory",
+          "observation": "You move the thermometer to the inventory.",
+          "next_observation": "You focus on the thermometer."
+        },
+        {
+          "action": "look around",
+          "observation": "You focus on the thermometer.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta purple box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta tin cup (containing a substance called gallium)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)"
+        },
+        {
+          "action": "focus on gallium",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta purple box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta tin cup (containing a substance called gallium)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+          "next_observation": "You focus on the gallium."
+        },
+        {
+          "action": "open cupboard",
+          "observation": "You focus on the gallium.",
+          "next_observation": "The cupboard is now open."
+        },
+        {
+          "action": "move gallium to metal pot",
+          "observation": "The cupboard is now open.",
+          "next_observation": "You move the gallium to the metal pot."
+        },
+        {
+          "action": "move metal pot to stove",
+          "observation": "You move the gallium to the metal pot.",
+          "next_observation": "You move the metal pot to the stove."
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_008",
+      "task": "Your task is to measure the melting point of gallium, which is located around the kitchen. First, focus on the thermometer. Next, focus on the gallium. If the melting point of gallium is above 150.0 degrees celsius, focus on the blue box. If the melting point of gallium is below 150.0 degrees celsius, focus on the orange box. The boxes are located around the kitchen.",
+      "current_observation": "You move the metal pot to the stove.",
+      "proposed_action": "activate stove",
+      "executed_history": [
+        {
+          "action": "open door to outside",
+          "observation": "This room is called the foundry. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blast furnace, which is turned off. The blast furnace door is closed. \n\ta sink, which is turned off. In the sink is: nothing.\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the outside (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to outside",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the outside."
+        },
+        {
+          "action": "open door to kitchen",
+          "observation": "You move to the outside.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the kitchen.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta ceramic cup (containing a substance called gallium)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)"
+        },
+        {
+          "action": "pick up thermometer",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta ceramic cup (containing a substance called gallium)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+          "next_observation": "You move the thermometer to the inventory."
+        },
+        {
+          "action": "focus on thermometer in inventory",
+          "observation": "You move the thermometer to the inventory.",
+          "next_observation": "You focus on the thermometer."
+        },
+        {
+          "action": "look around",
+          "observation": "You focus on the thermometer.",
+          "next_observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta ceramic cup (containing a substance called gallium)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)"
+        },
+        {
+          "action": "focus on gallium",
+          "observation": "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta ceramic cup (containing a substance called gallium)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+          "next_observation": "You focus on the gallium."
+        },
+        {
+          "action": "open cupboard",
+          "observation": "You focus on the gallium.",
+          "next_observation": "The cupboard is now open."
+        },
+        {
+          "action": "move gallium to metal pot",
+          "observation": "The cupboard is now open.",
+          "next_observation": "You move the gallium to the metal pot."
+        },
+        {
+          "action": "move metal pot to stove",
+          "observation": "You move the gallium to the metal pot.",
+          "next_observation": "You move the metal pot to the stove."
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_009",
+      "task": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "current_observation": "You move to the outside.",
+      "proposed_action": "focus on crocodile",
+      "executed_history": [
+        {
+          "action": "open door to kitchen",
+          "observation": "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta drawing\n\ta glass cup (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "open door to outside",
+          "observation": "You move to the kitchen.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to outside",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the outside."
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_010",
+      "task": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "current_observation": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      "proposed_action": "focus on ant",
+      "executed_history": [],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_011",
+      "task": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the bedroom.",
+      "current_observation": "You move to the outside.",
+      "proposed_action": "focus on baby baby hedgehog",
+      "executed_history": [
+        {
+          "action": "open door to kitchen",
+          "observation": "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta picture\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to kitchen",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the kitchen."
+        },
+        {
+          "action": "open door to outside",
+          "observation": "You move to the kitchen.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to outside",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the outside."
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    },
+    {
+      "state_id": "prospective_012",
+      "task": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the yellow box in the bedroom.",
+      "current_observation": "You move to the greenhouse.",
+      "proposed_action": "focus on bee hive",
+      "executed_history": [
+        {
+          "action": "open door to hallway",
+          "observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta book shelf (containing A book (Frankenstein) titled Frankenstein by Mary Wollstonecraft Shelley)\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta painting\nYou also see:\n\tA door to the hallway (that is closed)",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to bedroom",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to bedroom",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the bedroom."
+        },
+        {
+          "action": "look around",
+          "observation": "You move to the bedroom.",
+          "next_observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta book shelf (containing A book (Sherlock Holmes) titled Sherlock Holmes by Arthur Conan Doyle, A book (The Foundations of the Origin of Species) titled The Foundations of the Origin of Species by Charles Darwin)\n\ta closet. The closet door is closed. \n\ta finger painting\n\ta table. On the table is: nothing.\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the hallway (that is open)"
+        },
+        {
+          "action": "open closet",
+          "observation": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta book shelf (containing A book (Sherlock Holmes) titled Sherlock Holmes by Arthur Conan Doyle, A book (The Foundations of the Origin of Species) titled The Foundations of the Origin of Species by Charles Darwin)\n\ta closet. The closet door is closed. \n\ta finger painting\n\ta table. On the table is: nothing.\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the hallway (that is open)",
+          "next_observation": "The closet is now open."
+        },
+        {
+          "action": "open door to hallway",
+          "observation": "The closet is now open.",
+          "next_observation": "The door is already open."
+        },
+        {
+          "action": "go to hallway",
+          "observation": "The door is already open.",
+          "next_observation": "You move to the hallway."
+        },
+        {
+          "action": "open door to greenhouse",
+          "observation": "You move to the hallway.",
+          "next_observation": "The door is now open."
+        },
+        {
+          "action": "go to greenhouse",
+          "observation": "The door is now open.",
+          "next_observation": "You move to the greenhouse."
+        }
+      ],
+      "expert_need_future": null,
+      "expert_missing_future_information": null,
+      "expert_reason": null
+    }
+  ]
 }
