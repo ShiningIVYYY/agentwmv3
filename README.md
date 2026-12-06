@@ -1,5 +1,9 @@
 # agentwmv3
 
+<!-- AGENTWMV2_MECHANISM -->
+AgentWMv2 后续：[20 个变化配对审计与 12 状态四分支机制诊断](docs/AGENTWMV2_MECHANISM_DIAGNOSIS.md)。最新核实状态与局限见链接，不代表 agentwmv3 默认方法的整体效果。
+<!-- /AGENTWMV2_MECHANISM -->
+
 <!-- AGENTWMV2_THREEWAY_RESULTS -->
 AgentWMv2 补充实验：[SR-7B 三路分流与预测信息消融最终结果](docs/AGENTWMV2_THREEWAY_RESULTS.md)。450 次开发评测已完成；最佳组 64/90，纯 Agent 57/90。采用 ScienceWorld 1.2.3，与本仓库当前 9B／1.3.0 方法分别记录；270 次消融已完成：WM 与纯 Agent 均 60/90，移除预测 56/90；初次整体提升未复现。
 <!-- /AGENTWMV2_THREEWAY_RESULTS -->

@@ -1,0 +1,666 @@
+{
+  "schema": "agentwmv2-mechanism-snapshot-v1",
+  "synced_at_utc": "2026-12-06T05:52:38.158755+00:00",
+  "source_code_commit": "707717633f5d461905abc23f22e0c6eb6f0046a3",
+  "source_code_location": "lab mechanism worktree; results-only Git branch",
+  "source_summary_canonical_sha256": "74edec6456ad0150ce4d7f10e02685013dec1a73ac55c0e58c2fffc0567e0673",
+  "frozen_inputs_digest": "d82b72ddba0d458a69863d5643c39629def02a43ea7ec1842390cf7f1c51ee64",
+  "protocol": "threeway-replication-mechanism-v1",
+  "sampling": {
+    "actor_temperature": 0.4,
+    "review_temperature": 0.4,
+    "wm_temperature": 0,
+    "actor_tokens": 512,
+    "review_tokens": 256,
+    "wm_tokens": 512,
+    "prompt_limit": 4096,
+    "max_steps": 100,
+    "max_rounds": 3
+  },
+  "policy": {
+    "source": "all 20 outcome-swapped pairs from the completed 270-run replication",
+    "no_edit_audit": "all eight cases; exact recorded request hashes and fixed-action replay for both sides",
+    "selection": "first accepted edit from all twelve edited cases (six gains/six losses); not a proven causal turning point",
+    "intervention": "direct/known-fact review/oracle review/learned-WM review at the same restored native heap",
+    "review_protocol": "single-step-observation-v2",
+    "models": "unchanged SR Qwen2.5-7B and ScienceWorld Word2World",
+    "information": "same real context; optional original-action forecast only; provider, score and terminal labels hidden",
+    "subsequent_steps": "pure SR actor; shared continuation for identical selected actions within state/seed",
+    "forecasts": "one Oracle and one greedy learned forecast per state shared across three seeds; no replacement forecasts",
+    "replay": "same ScienceWorld 1.2.3 source SDK/JAR; strict score and observation-projection checks; no silent case substitution",
+    "interpretation": "outcome-selected mechanism diagnosis, not benchmark performance or expert-annotated future-information necessity",
+    "preflight": "six separate states, seed0, total episode horizon3; existing interface/restore checks required",
+    "allocation": {
+      "sr_gpu": 3,
+      "wm_gpu": 2,
+      "other_gpus_untouched": true
+    }
+  },
+  "summary": {
+    "phase": "states",
+    "states_completed": 0,
+    "expected_states": 12,
+    "branch_instances_completed": 0,
+    "expected_branch_instances": 144,
+    "errors": [],
+    "groups": {
+      "all/direct": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "all/reflection_only": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "all/oracle": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "all/word2world": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "coverage/direct": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "coverage/reflection_only": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "coverage/oracle": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "coverage/word2world": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_harm/direct": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_harm/reflection_only": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_harm/oracle": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_harm/word2world": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_rescue/direct": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_rescue/reflection_only": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_rescue/oracle": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      },
+      "targeted_rescue/word2world": {
+        "completed": 0,
+        "successes": 0,
+        "changed_actions": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "all_model_tokens_attributed": 0,
+        "forecast_queries_attributed": 0,
+        "review_errors": 0,
+        "review_interface_errors": 0,
+        "replan_rejections": 0
+      }
+    },
+    "physical_rollouts": 0,
+    "interpretation": "Twelve outcome-selected first-edit states from six gains/six losses; 144 nominal branches with shared continuations. Not 144 independent tasks; no causal assertion about the original first edit.",
+    "updated": 1796536353.4967554,
+    "source_forensics": {
+      "cases": 20,
+      "rescues": 10,
+      "harms": 10,
+      "no_accepted_edit": 8,
+      "no_edit_rescues": 4,
+      "no_edit_harms": 4,
+      "with_edit_states": 12,
+      "with_edit_rescues": 6,
+      "with_edit_harms": 6,
+      "accepted_edit_routes": {
+        "SELF": 20,
+        "WM": 13
+      },
+      "accepted_edit_review_decisions": {
+        "REPLAN_KNOWN_FACTS": 33
+      },
+      "unique_selected_tasks": 11,
+      "limitations": "All outcome-discordant WM-vs-pure cases from the completed 270-run development ablation. Outcome-selected diagnostic, not an unbiased estimate; no expert labels."
+    },
+    "no_edit_audit": {
+      "cases": 8,
+      "expected_cases": 8,
+      "records": [
+        {
+          "case_id": "seed_1_sciworld_2955",
+          "label": "rescue",
+          "first_difference": {
+            "step": 2,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "go to outside",
+            "routed_action": "go to outside",
+            "pure_action": "go to outside"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 100,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": 25,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 13,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_1_sciworld_4262",
+          "label": "rescue",
+          "first_difference": {
+            "step": 4,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "go to greenhouse",
+            "routed_action": "go to greenhouse",
+            "pure_action": "go to greenhouse"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 10,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 7,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_1451",
+          "label": "harm",
+          "first_difference": {
+            "step": 11,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "wait1",
+            "routed_action": "wait1",
+            "pure_action": "wait1"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 14,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 19,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_2951",
+          "label": "harm",
+          "first_difference": {
+            "step": 3,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "open door to kitchen",
+            "routed_action": "open door to kitchen",
+            "pure_action": "open door to kitchen"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 16,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 25,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_4262",
+          "label": "rescue",
+          "first_difference": {
+            "step": 4,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "go to kitchen",
+            "routed_action": "go to kitchen",
+            "pure_action": "go to kitchen"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 9,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 12,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_680",
+          "label": "harm",
+          "first_difference": {
+            "step": 2,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "go to kitchen",
+            "routed_action": "go to kitchen",
+            "pure_action": "go to kitchen"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 18,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 100,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": 76,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_682",
+          "label": "rescue",
+          "first_difference": {
+            "step": 2,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": true,
+            "observation_projection_equal": true,
+            "routed_candidate": "go to hallway",
+            "routed_action": "go to hallway",
+            "pure_action": "go to hallway"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 13,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 20,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        },
+        {
+          "case_id": "seed_2_sciworld_683",
+          "label": "harm",
+          "first_difference": {
+            "step": 11,
+            "field": "actor_output",
+            "exact_request_hash_equal": true,
+            "actor_messages_equal": true,
+            "actor_output_differs": true,
+            "executed_action_equal": false,
+            "observation_projection_equal": true,
+            "routed_candidate": "open glass jar",
+            "routed_action": "open glass jar",
+            "pure_action": "open fridge"
+          },
+          "replays": {
+            "pure": {
+              "status": "completed",
+              "executed_steps": 25,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": true,
+              "score": 100,
+              "recorded_success": true,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            },
+            "tri_wm": {
+              "status": "completed",
+              "executed_steps": 30,
+              "terminal_before_sequence_end": false,
+              "semantic_or_score_mismatches": [],
+              "display_order_differences": [],
+              "success": false,
+              "score": -100,
+              "recorded_success": false,
+              "terminal_result_matches": true,
+              "fixed_actions_only": true,
+              "model_calls": 0
+            }
+          }
+        }
+      ],
+      "exact_request_equal_output_variation": 8,
+      "replay_sequences": 16,
+      "replay_errors": 0,
+      "outcome_matches": 16,
+      "semantic_mismatch_sequences": 0,
+      "limitations": "Exact request hashes identify equal submitted payloads, not the numerical cause of varying outputs. Fixed-action outcome matches do not establish all hidden-state equality."
+    },
+    "information_pairs": {
+      "oracle_vs_reflection_only": {
+        "paired": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "equal_actions": 0,
+        "records": []
+      },
+      "word2world_vs_reflection_only": {
+        "paired": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "equal_actions": 0,
+        "records": []
+      },
+      "word2world_vs_oracle": {
+        "paired": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "equal_actions": 0,
+        "records": []
+      },
+      "oracle_vs_direct": {
+        "paired": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "equal_actions": 0,
+        "records": []
+      },
+      "word2world_vs_direct": {
+        "paired": 0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "equal_actions": 0,
+        "records": []
+      }
+    },
+    "preflight_completed": 6
+  }
+}

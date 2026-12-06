@@ -1,0 +1,1112 @@
+{
+  "summary": {
+    "cases": 20,
+    "rescues": 10,
+    "harms": 10,
+    "no_accepted_edit": 8,
+    "no_edit_rescues": 4,
+    "no_edit_harms": 4,
+    "with_edit_states": 12,
+    "with_edit_rescues": 6,
+    "with_edit_harms": 6,
+    "accepted_edit_routes": {
+      "SELF": 20,
+      "WM": 13
+    },
+    "accepted_edit_review_decisions": {
+      "REPLAN_KNOWN_FACTS": 33
+    },
+    "unique_selected_tasks": 11,
+    "limitations": "All outcome-discordant WM-vs-pure cases from the completed 270-run development ablation. Outcome-selected diagnostic, not an unbiased estimate; no expert labels."
+  },
+  "cases": [
+    {
+      "case_id": "seed_0_sciworld_2352",
+      "seed": 0,
+      "task_id": "sciworld_2352",
+      "task_type": "test-conductivity-of-unknown-substances",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 2,
+      "first_difference": {
+        "step": 2,
+        "field": "executed_action",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": false,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to foundry",
+        "routed_action": "open door to foundry",
+        "pure_action": "go to foundry"
+      },
+      "first_action_difference": {
+        "step": 2,
+        "classification": "SELF_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "go to foundry",
+        "routed_action": "open door to foundry",
+        "pure_action": "go to foundry"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 2,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to foundry",
+          "selected_action": "open door to foundry",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 3,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to foundry",
+          "selected_action": "look around",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_0_sciworld_2353",
+      "seed": 0,
+      "task_id": "sciworld_2353",
+      "task_type": "test-conductivity-of-unknown-substances",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 2,
+      "first_difference": {
+        "step": 2,
+        "field": "executed_action",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": false,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to foundry",
+        "routed_action": "go to greenhouse",
+        "pure_action": "go to foundry"
+      },
+      "first_action_difference": {
+        "step": 2,
+        "classification": "SELF_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "go to foundry",
+        "routed_action": "go to greenhouse",
+        "pure_action": "go to foundry"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 2,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to foundry",
+          "selected_action": "go to greenhouse",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 3,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "open door to kitchen",
+          "selected_action": "go to kitchen",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_0_sciworld_2355",
+      "seed": 0,
+      "task_id": "sciworld_2355",
+      "task_type": "test-conductivity-of-unknown-substances",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 4,
+        "field": "executed_action",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": false,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to kitchen",
+        "routed_action": "go to foundry",
+        "pure_action": "go to kitchen"
+      },
+      "first_action_difference": {
+        "step": 4,
+        "classification": "SELF_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "go to kitchen",
+        "routed_action": "go to foundry",
+        "pure_action": "go to kitchen"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 4,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to kitchen",
+          "selected_action": "go to foundry",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_0_sciworld_4260",
+      "seed": 0,
+      "task_id": "sciworld_4260",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 5,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "focus on crocodile",
+        "routed_action": "focus on crocodile",
+        "pure_action": "focus on crocodile"
+      },
+      "first_action_difference": {
+        "step": 6,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "focus on crocodile",
+        "routed_action": "focus on crocodile",
+        "pure_action": "focus on chameleon"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 8,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "focus on crocodile",
+          "selected_action": "focus on egg parrot",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_0_sciworld_4261",
+      "seed": 0,
+      "task_id": "sciworld_4261",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 3,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "open door to outside",
+        "routed_action": "open door to outside",
+        "pure_action": "open door to outside"
+      },
+      "first_action_difference": {
+        "step": 7,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": true,
+        "routed_candidate": "focus on ant",
+        "routed_action": "focus on egg giant tortoise",
+        "pure_action": "wait1"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 7,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "focus on ant",
+          "selected_action": "focus on egg giant tortoise",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_0_sciworld_4262",
+      "seed": 0,
+      "task_id": "sciworld_4262",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 2,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to hallway",
+        "routed_action": "go to hallway",
+        "pure_action": "go to hallway"
+      },
+      "first_action_difference": {
+        "step": 8,
+        "classification": "SELF_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "focus on chameleon",
+        "routed_action": "focus on egg giant tortoise",
+        "pure_action": "focus on chameleon"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 8,
+          "route": "SELF",
+          "classification": "SELF_KNOWN_ERROR",
+          "candidate": "focus on chameleon",
+          "selected_action": "focus on egg giant tortoise",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_135",
+      "seed": 1,
+      "task_id": "sciworld_135",
+      "task_type": "use-thermometer",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 4,
+      "first_difference": {
+        "step": 3,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "open door to kitchen",
+        "routed_action": "open door to kitchen",
+        "pure_action": "open door to kitchen"
+      },
+      "first_action_difference": {
+        "step": 20,
+        "classification": "WM_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "go to bathroom",
+        "routed_action": "open door to kitchen",
+        "pure_action": "go to bathroom"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 20,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "go to bathroom",
+          "selected_action": "open door to kitchen",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 24,
+          "route": "WM",
+          "classification": "WM_RESOURCE_CONSEQUENCE",
+          "candidate": "move unknown substance B in inventory to orange box",
+          "selected_action": "focus on thermometer in inventory",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 28,
+          "route": "WM",
+          "classification": "WM_RESOURCE_CONSEQUENCE",
+          "candidate": "open door to bedroom",
+          "selected_action": "open door to hallway",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 81,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "pick up orange box",
+          "selected_action": "focus on thermometer in inventory",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_2954",
+      "seed": 1,
+      "task_id": "sciworld_2954",
+      "task_type": "find-living-thing",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 2,
+      "first_difference": {
+        "step": 3,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "open door to outside",
+        "routed_action": "open door to outside",
+        "pure_action": "open door to hallway"
+      },
+      "first_action_difference": {
+        "step": 3,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "open door to outside",
+        "routed_action": "open door to outside",
+        "pure_action": "open door to hallway"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 11,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "pick up chameleon",
+          "selected_action": "look around",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 20,
+          "route": "WM",
+          "classification": "WM_RESOURCE_CONSEQUENCE",
+          "candidate": "move egg dove egg in inventory to red box",
+          "selected_action": "focus on dove",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_2955",
+      "seed": 1,
+      "task_id": "sciworld_2955",
+      "task_type": "find-living-thing",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 2,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to outside",
+        "routed_action": "go to outside",
+        "pure_action": "go to outside"
+      },
+      "first_action_difference": {
+        "step": 3,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "focus on baby baby elephant",
+        "routed_action": "focus on baby baby elephant",
+        "pure_action": "focus on crocodile"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_1_sciworld_4260",
+      "seed": 1,
+      "task_id": "sciworld_4260",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 1,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "open door to kitchen",
+        "routed_action": "open door to kitchen",
+        "pure_action": "open door to kitchen"
+      },
+      "first_action_difference": {
+        "step": 6,
+        "classification": "SELF_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "focus on baby baby elephant",
+        "routed_action": "focus on egg parrot",
+        "pure_action": "focus on baby baby elephant"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 6,
+          "route": "SELF",
+          "classification": "SELF_KNOWN_ERROR",
+          "candidate": "focus on baby baby elephant",
+          "selected_action": "focus on egg parrot",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_4262",
+      "seed": 1,
+      "task_id": "sciworld_4262",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 4,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to greenhouse",
+        "routed_action": "go to greenhouse",
+        "pure_action": "go to greenhouse"
+      },
+      "first_action_difference": {
+        "step": 7,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "focus on egg giant tortoise",
+        "routed_action": "focus on egg giant tortoise",
+        "pure_action": "focus on crocodile"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_1_sciworld_678",
+      "seed": 1,
+      "task_id": "sciworld_678",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 13,
+      "first_difference": {
+        "step": 8,
+        "field": "executed_action",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": false,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "move gallium to metal pot",
+        "routed_action": "move gallium to paper cup containing gallium",
+        "pure_action": "move gallium to metal pot"
+      },
+      "first_action_difference": {
+        "step": 8,
+        "classification": "WM_accepted_edit",
+        "observation_projection_equal": true,
+        "original_proposal_equal": true,
+        "accepted_edit": true,
+        "routed_candidate": "move gallium to metal pot",
+        "routed_action": "move gallium to paper cup containing gallium",
+        "pure_action": "move gallium to metal pot"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 8,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "move gallium to metal pot",
+          "selected_action": "move gallium to paper cup containing gallium",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 11,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 12,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 13,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 14,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 15,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 16,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 17,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 18,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 19,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "go to outside",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 27,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "examine gallium",
+          "selected_action": "open door to outside",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 36,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "focus on gallium",
+          "selected_action": "open door to kitchen",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 39,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "open door to hallway",
+          "selected_action": "open door to kitchen",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_682",
+      "seed": 1,
+      "task_id": "sciworld_682",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 4,
+      "first_difference": {
+        "step": 6,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "focus on thermometer in inventory",
+        "routed_action": "focus on thermometer in inventory",
+        "pure_action": "focus on thermometer in inventory"
+      },
+      "first_action_difference": {
+        "step": 11,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "move metal pot to sink",
+        "routed_action": "move metal pot to sink",
+        "pure_action": "move metal pot to stove"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 24,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "focus on liquid gallium",
+          "selected_action": "focus on thermometer",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 31,
+          "route": "WM",
+          "classification": "WM_STATE_EFFECT",
+          "candidate": "focus on orange box",
+          "selected_action": "go to kitchen",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 88,
+          "route": "SELF",
+          "classification": "SELF_KNOWN_ERROR",
+          "candidate": "focus on crocodile",
+          "selected_action": "focus on thermometer",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        },
+        {
+          "step": 97,
+          "route": "SELF",
+          "classification": "SELF_KNOWN_ERROR",
+          "candidate": "focus on crocodile",
+          "selected_action": "wait1",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_1_sciworld_683",
+      "seed": 1,
+      "task_id": "sciworld_683",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 1,
+      "first_difference": {
+        "step": 2,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to kitchen",
+        "routed_action": "go to kitchen",
+        "pure_action": "go to kitchen"
+      },
+      "first_action_difference": {
+        "step": 7,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "open glass jar",
+        "routed_action": "open glass jar",
+        "pure_action": "open fridge"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": [
+        {
+          "step": 16,
+          "route": "SELF",
+          "classification": "SELF_REPEATED_FAILURE",
+          "candidate": "open door to hallway",
+          "selected_action": "focus on thermometer",
+          "review_decisions": [
+            "REPLAN_KNOWN_FACTS"
+          ],
+          "forecast_semantic_correctness": null,
+          "warning": "The forecast describes the candidate, while actual feedback describes the selected replacement. Do not compare them as a prediction-accuracy label."
+        }
+      ]
+    },
+    {
+      "case_id": "seed_2_sciworld_1451",
+      "seed": 2,
+      "task_id": "sciworld_1451",
+      "task_type": "test-conductivity",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 11,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "wait1",
+        "routed_action": "wait1",
+        "pure_action": "wait1"
+      },
+      "first_action_difference": {
+        "step": 13,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "wait1",
+        "routed_action": "wait1",
+        "pure_action": "look around"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_2_sciworld_2951",
+      "seed": 2,
+      "task_id": "sciworld_2951",
+      "task_type": "find-living-thing",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 3,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "open door to kitchen",
+        "routed_action": "open door to kitchen",
+        "pure_action": "open door to kitchen"
+      },
+      "first_action_difference": {
+        "step": 7,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "focus on baby baby hedgehog",
+        "routed_action": "focus on baby baby hedgehog",
+        "pure_action": "look around"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_2_sciworld_4262",
+      "seed": 2,
+      "task_id": "sciworld_4262",
+      "task_type": "lifespan-longest-lived",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 4,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to kitchen",
+        "routed_action": "go to kitchen",
+        "pure_action": "go to kitchen"
+      },
+      "first_action_difference": {
+        "step": 9,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "focus on baby baby dragonfly",
+        "routed_action": "focus on baby baby dragonfly",
+        "pure_action": "focus on baby baby hedgehog"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_2_sciworld_680",
+      "seed": 2,
+      "task_id": "sciworld_680",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 2,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to kitchen",
+        "routed_action": "go to kitchen",
+        "pure_action": "go to kitchen"
+      },
+      "first_action_difference": {
+        "step": 10,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "activate stove",
+        "routed_action": "activate stove",
+        "pure_action": "move metal pot to stove"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_2_sciworld_682",
+      "seed": 2,
+      "task_id": "sciworld_682",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "rescue",
+      "routed_success": true,
+      "pure_success": false,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 2,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": true,
+        "observation_projection_equal": true,
+        "routed_candidate": "go to hallway",
+        "routed_action": "go to hallway",
+        "pure_action": "go to hallway"
+      },
+      "first_action_difference": {
+        "step": 5,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "look around",
+        "routed_action": "look around",
+        "pure_action": "pick up thermometer"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    },
+    {
+      "case_id": "seed_2_sciworld_683",
+      "seed": 2,
+      "task_id": "sciworld_683",
+      "task_type": "measure-melting-point-known-substance",
+      "label": "harm",
+      "routed_success": false,
+      "pure_success": true,
+      "accepted_edit_count": 0,
+      "first_difference": {
+        "step": 11,
+        "field": "actor_output",
+        "exact_request_hash_equal": true,
+        "actor_messages_equal": true,
+        "actor_output_differs": true,
+        "executed_action_equal": false,
+        "observation_projection_equal": true,
+        "routed_candidate": "open glass jar",
+        "routed_action": "open glass jar",
+        "pure_action": "open fridge"
+      },
+      "first_action_difference": {
+        "step": 11,
+        "classification": "actor_proposal_divergence",
+        "observation_projection_equal": true,
+        "original_proposal_equal": false,
+        "accepted_edit": false,
+        "routed_candidate": "open glass jar",
+        "routed_action": "open glass jar",
+        "pure_action": "open fridge"
+      },
+      "attribution": "Outcome association only; do not identify the first edit as the cause of success or failure.",
+      "interventions": []
+    }
+  ]
+}
