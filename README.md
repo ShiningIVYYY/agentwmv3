@@ -1,5 +1,9 @@
 # agentwmv3
 
+<!-- AGENTWMV2_SHARED_REVIEW -->
+AgentWMv2：[相同输入共享修订与新任务变体诊断](docs/AGENTWMV2_SHARED_REVIEW_STUDY.md)，分阶段报告进度、共享一致性与实际成本；原有实验结果保留。
+<!-- /AGENTWMV2_SHARED_REVIEW -->
+
 <!-- AGENTWMV2_MECHANISM -->
 AgentWMv2 后续：[四分支机制诊断及最终分析](docs/AGENTWMV2_MECHANISM_DIAGNOSIS.md)已完成 144/144 个名义分支；直接执行／仅反思／Oracle／学习型 WM 成功数为 19／23／22／22（各 36 个筛选状态—种子配对）。准确预测未超过仅反思，且观察到相同输入的重规划输出波动；不代表 agentwmv3 默认方法或总体 benchmark 效果。
 <!-- /AGENTWMV2_MECHANISM -->

@@ -1,0 +1,329 @@
+{
+  "schema": "shared-review-study-snapshot-v1",
+  "synced_at_utc": "2026-12-06T19:25:39.511847+00:00",
+  "source_code_commit": "4c050d2692f77bf25dcd517f91ef07557f73c937",
+  "sampling": {
+    "actor_temperature": 0.4,
+    "review_temperature": 0.4,
+    "wm_temperature": 0,
+    "actor_tokens": 512,
+    "review_tokens": 256,
+    "wm_tokens": 512,
+    "prompt_limit": 4096,
+    "max_steps": 100,
+    "max_rounds": 3
+  },
+  "policy": {
+    "order": "repair preflight -> repair complete -> 12 pure source episodes -> fixed trigger selection and model-only prelabels -> prospective four-arm diagnosis",
+    "no_outcome_tuning": true,
+    "missing": "No trigger means no state; no outcome-based task/state replacement",
+    "scope": "New task IDs in known training distribution, not unseen-goal or official-test evidence",
+    "forecast_target": "next observation only, not complete hidden future state; information need and information availability differ",
+    "other_gpus_untouched": true
+  },
+  "input_sharing_policy": {
+    "sharing": "Per state and seed, identical complete visible context, action validator inputs and generation configuration share ONE complete review/replan pipeline; differing inputs never share",
+    "order": "predeclared seed-rotated reflection_only/oracle/word2world order; first matching visible input is representative",
+    "visibility": "observation/available/complete only; no provider identity, future score or terminal labels",
+    "continuation": "same selected action shares ONE pure-actor continuation at restored heap",
+    "oracle": "one original-action forecast; verify restored original execution at each seed",
+    "costs": "report nominal per-arm attribution separately from unique physical review pipelines, tails and forecasts",
+    "models": "unchanged SR Qwen2.5-7B and Word2World ScienceWorld; unchanged reviewer prompt",
+    "allocation": {
+      "sr_gpu": 3,
+      "wm_gpu": 2,
+      "other_gpus_untouched": true
+    }
+  },
+  "manifest": {
+    "protocol": "scienceworld-context-v2",
+    "env": "scienceworld",
+    "tasks": [
+      {
+        "task_id": "sciworld_1457",
+        "index": 1457,
+        "taskName": "test-conductivity",
+        "variationIdx": 21,
+        "initial_score": 0,
+        "task_description_sha256": "3372275ce79de35c78ea31d31be79bb4944a5200ed7aa83f92f277ca54acb58a"
+      },
+      {
+        "task_id": "sciworld_1458",
+        "index": 1458,
+        "taskName": "test-conductivity",
+        "variationIdx": 22,
+        "initial_score": 0,
+        "task_description_sha256": "64f53909095ed31d02ea1fe773e11df1410fabeabfea8677f5e77c007c87983c"
+      },
+      {
+        "task_id": "sciworld_2357",
+        "index": 2357,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 21,
+        "initial_score": 0,
+        "task_description_sha256": "c90827276b3ef0df5d1311969ac9bfeab1b76a8dbba11ee1aaaa79e35430bc2c"
+      },
+      {
+        "task_id": "sciworld_2358",
+        "index": 2358,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 22,
+        "initial_score": 0,
+        "task_description_sha256": "5da22ca1b071970e697e4cc1afcf454fa6a924d6b4d4fb599631859cb03afe2b"
+      },
+      {
+        "task_id": "sciworld_141",
+        "index": 141,
+        "taskName": "use-thermometer",
+        "variationIdx": 21,
+        "initial_score": 0,
+        "task_description_sha256": "9aa4d7eb50878a283aad8c7c9ea424a8fbec40cf9c512ff24cc958a8945e6374"
+      },
+      {
+        "task_id": "sciworld_142",
+        "index": 142,
+        "taskName": "use-thermometer",
+        "variationIdx": 22,
+        "initial_score": 0,
+        "task_description_sha256": "b2242521bb769fed43bf29044b9aec7c00c70e0462ca60aaace440a0d26756b9"
+      },
+      {
+        "task_id": "sciworld_685",
+        "index": 685,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 25,
+        "initial_score": 0,
+        "task_description_sha256": "8c8ac187c6368b09609f3ce8ea09553789ef5303839402113b27ecd35212fdf7"
+      },
+      {
+        "task_id": "sciworld_686",
+        "index": 686,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 26,
+        "initial_score": 0,
+        "task_description_sha256": "c572ebdcb00a5cc00c8c5e6a954ff18d15435e530bfc49fbfbac875f3fd283c4"
+      },
+      {
+        "task_id": "sciworld_4264",
+        "index": 4264,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 24,
+        "initial_score": 0,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8"
+      },
+      {
+        "task_id": "sciworld_4265",
+        "index": 4265,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 25,
+        "initial_score": 0,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8"
+      },
+      {
+        "task_id": "sciworld_2957",
+        "index": 2957,
+        "taskName": "find-living-thing",
+        "variationIdx": 21,
+        "initial_score": 0,
+        "task_description_sha256": "8b20e4a5d21517f3f37241acce432542fb00f034c2fa94e675c6d5a7003180d0"
+      },
+      {
+        "task_id": "sciworld_2958",
+        "index": 2958,
+        "taskName": "find-living-thing",
+        "variationIdx": 22,
+        "initial_score": 0,
+        "task_description_sha256": "2657fa289f57dce26483d636c32d6bb5652176a805f3fb1bdf89985eb2665515"
+      }
+    ],
+    "AgentEval_revision": "1f090d52ef01a83a889da02699e34a500e35a274",
+    "test_sha256": "78fbe5ed7ba545f1a2ee08397a5e740f622872b6a3ee70315d349c4287675c79",
+    "scienceworld_version": "1.2.3",
+    "simulator_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+    "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
+  },
+  "summary": {
+    "phase": "repair_diagnosis",
+    "error": null,
+    "updated": 1796585138.490119,
+    "stages": {
+      "repair": {
+        "phase": "states",
+        "states_completed": 0,
+        "expected_states": 12,
+        "branch_instances_completed": 0,
+        "expected_branch_instances": 144,
+        "errors": [],
+        "groups": {
+          "all/direct": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "all/reflection_only": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "all/oracle": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "all/word2world": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_harm/direct": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_harm/reflection_only": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_harm/oracle": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_harm/word2world": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_rescue/direct": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_rescue/reflection_only": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_rescue/oracle": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          },
+          "targeted_rescue/word2world": {
+            "completed": 0,
+            "successes": 0,
+            "changed_actions": 0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "all_model_tokens_attributed": 0,
+            "forecast_queries_attributed": 0,
+            "review_errors": 0,
+            "review_interface_errors": 0,
+            "replan_rejections": 0
+          }
+        },
+        "physical_rollouts": 0,
+        "interpretation": "Shared identical visible selection inputs and action continuations; source strata/model prelabels are not expert necessity labels. Nominal branches are not independent tasks.",
+        "updated": 1796585138.487044,
+        "information_pairs": {},
+        "by_model_prelabel": {},
+        "physical_selection_pipelines": 0,
+        "physical_review_tokens": 0,
+        "physical_actor_tail_tokens": 0,
+        "physical_wm_tokens": 0,
+        "preflight_completed": 6
+      },
+      "prospective": null
+    },
+    "collection": {
+      "completed": 0,
+      "expected": 12,
+      "errors": 0,
+      "model_tokens": 0
+    },
+    "selection": null
+  },
+  "classification": {
+    "completed": 0,
+    "model_tokens": 0
+  },
+  "source_summary_canonical_sha256": "e3000f2c543ffc34701adfd53e0ef979c012ccfdba2cc4eef88abf282c0f5681"
+}
