@@ -1,7 +1,7 @@
 # agentwmv3
 
 <!-- AGENTWMV2_MECHANISM -->
-AgentWMv2 后续：[20 个变化配对审计与 12 状态四分支机制诊断](docs/AGENTWMV2_MECHANISM_DIAGNOSIS.md)。最新核实状态与局限见链接，不代表 agentwmv3 默认方法的整体效果。
+AgentWMv2 后续：[四分支机制诊断及最终分析](docs/AGENTWMV2_MECHANISM_DIAGNOSIS.md)已完成 144/144 个名义分支；直接执行／仅反思／Oracle／学习型 WM 成功数为 19／23／22／22（各 36 个筛选状态—种子配对）。准确预测未超过仅反思，且观察到相同输入的重规划输出波动；不代表 agentwmv3 默认方法或总体 benchmark 效果。
 <!-- /AGENTWMV2_MECHANISM -->
 
 <!-- AGENTWMV2_THREEWAY_RESULTS -->
