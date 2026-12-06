@@ -1,6 +1,6 @@
 {
   "schema": "shared-review-study-snapshot-v1",
-  "synced_at_utc": "2026-12-06T21:01:21.669357+00:00",
+  "synced_at_utc": "2026-12-06T21:46:29.864782+00:00",
   "source_code_commit": "4c050d2692f77bf25dcd517f91ef07557f73c937",
   "sampling": {
     "actor_temperature": 0.4,
@@ -143,9 +143,9 @@
     "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
   },
   "summary": {
-    "phase": "prospective_diagnosis",
+    "phase": "completed",
     "error": null,
-    "updated": 1796590876.2875607,
+    "updated": 1796593104.545484,
     "stages": {
       "repair": {
         "phase": "completed",
@@ -374,163 +374,199 @@
         "preflight_completed": 6
       },
       "prospective": {
-        "phase": "states",
-        "states_completed": 2,
+        "phase": "completed",
+        "states_completed": 12,
         "expected_states": 12,
-        "branch_instances_completed": 24,
+        "branch_instances_completed": 144,
         "expected_branch_instances": 144,
         "errors": [],
         "groups": {
           "all/direct": {
-            "completed": 6,
-            "successes": 6,
+            "completed": 36,
+            "successes": 25,
             "changed_actions": 0,
             "failure_to_success": 0,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 133633,
+            "all_model_tokens_attributed": 2659563,
             "forecast_queries_attributed": 0,
             "review_errors": 0,
             "review_interface_errors": 0,
             "replan_rejections": 0
           },
           "all/reflection_only": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 142462,
+            "completed": 36,
+            "successes": 25,
+            "changed_actions": 9,
+            "failure_to_success": 2,
+            "success_to_failure": 2,
+            "all_model_tokens_attributed": 2725201,
             "forecast_queries_attributed": 0,
-            "review_errors": 0,
+            "review_errors": 6,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 6
           },
           "all/oracle": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 142552,
-            "forecast_queries_attributed": 6,
-            "review_errors": 0,
+            "completed": 36,
+            "successes": 27,
+            "changed_actions": 8,
+            "failure_to_success": 3,
+            "success_to_failure": 1,
+            "all_model_tokens_attributed": 1622277,
+            "forecast_queries_attributed": 36,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 4
           },
           "all/word2world": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 159541,
-            "forecast_queries_attributed": 6,
-            "review_errors": 0,
+            "completed": 36,
+            "successes": 25,
+            "changed_actions": 6,
+            "failure_to_success": 1,
+            "success_to_failure": 1,
+            "all_model_tokens_attributed": 2073730,
+            "forecast_queries_attributed": 36,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 4
           },
           "prospective/direct": {
-            "completed": 6,
-            "successes": 6,
+            "completed": 36,
+            "successes": 25,
             "changed_actions": 0,
             "failure_to_success": 0,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 133633,
+            "all_model_tokens_attributed": 2659563,
             "forecast_queries_attributed": 0,
             "review_errors": 0,
             "review_interface_errors": 0,
             "replan_rejections": 0
           },
           "prospective/reflection_only": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 142462,
+            "completed": 36,
+            "successes": 25,
+            "changed_actions": 9,
+            "failure_to_success": 2,
+            "success_to_failure": 2,
+            "all_model_tokens_attributed": 2725201,
             "forecast_queries_attributed": 0,
-            "review_errors": 0,
+            "review_errors": 6,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 6
           },
           "prospective/oracle": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 142552,
-            "forecast_queries_attributed": 6,
-            "review_errors": 0,
+            "completed": 36,
+            "successes": 27,
+            "changed_actions": 8,
+            "failure_to_success": 3,
+            "success_to_failure": 1,
+            "all_model_tokens_attributed": 1622277,
+            "forecast_queries_attributed": 36,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 4
           },
           "prospective/word2world": {
-            "completed": 6,
-            "successes": 6,
-            "changed_actions": 0,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "all_model_tokens_attributed": 159541,
-            "forecast_queries_attributed": 6,
-            "review_errors": 0,
+            "completed": 36,
+            "successes": 25,
+            "changed_actions": 6,
+            "failure_to_success": 1,
+            "success_to_failure": 1,
+            "all_model_tokens_attributed": 2073730,
+            "forecast_queries_attributed": 36,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 4
           }
         },
-        "physical_rollouts": 6,
+        "physical_rollouts": 49,
         "interpretation": "Shared identical visible selection inputs and action continuations; source strata/model prelabels are not expert necessity labels. Nominal branches are not independent tasks.",
-        "updated": 1796590876.282706,
+        "updated": 1796593104.5404713,
         "information_pairs": {
           "oracle_vs_reflection_only": {
-            "paired": 6,
-            "failure_to_success": 0,
+            "paired": 36,
+            "failure_to_success": 2,
             "success_to_failure": 0,
-            "equal_actions": 6,
+            "equal_actions": 28,
             "equal_inputs": 0,
             "equal_input_violations": 0
           },
           "word2world_vs_reflection_only": {
-            "paired": 6,
-            "failure_to_success": 0,
-            "success_to_failure": 0,
-            "equal_actions": 6,
+            "paired": 36,
+            "failure_to_success": 1,
+            "success_to_failure": 1,
+            "equal_actions": 28,
             "equal_inputs": 0,
             "equal_input_violations": 0
           },
           "word2world_vs_oracle": {
-            "paired": 6,
+            "paired": 36,
             "failure_to_success": 0,
-            "success_to_failure": 0,
-            "equal_actions": 6,
-            "equal_inputs": 6,
+            "success_to_failure": 2,
+            "equal_actions": 34,
+            "equal_inputs": 24,
             "equal_input_violations": 0
           }
         },
         "by_model_prelabel": {
           "DIRECT": {
             "direct": {
-              "completed": 6,
-              "successes": 6
+              "completed": 30,
+              "successes": 20
             },
             "reflection_only": {
-              "completed": 6,
-              "successes": 6
+              "completed": 30,
+              "successes": 21
             },
             "oracle": {
-              "completed": 6,
-              "successes": 6
+              "completed": 30,
+              "successes": 23
             },
             "word2world": {
-              "completed": 6,
-              "successes": 6
+              "completed": 30,
+              "successes": 21
+            }
+          },
+          "UNCERTAIN": {
+            "direct": {
+              "completed": 3,
+              "successes": 3
+            },
+            "reflection_only": {
+              "completed": 3,
+              "successes": 3
+            },
+            "oracle": {
+              "completed": 3,
+              "successes": 3
+            },
+            "word2world": {
+              "completed": 3,
+              "successes": 3
+            }
+          },
+          "SELF": {
+            "direct": {
+              "completed": 3,
+              "successes": 2
+            },
+            "reflection_only": {
+              "completed": 3,
+              "successes": 1
+            },
+            "oracle": {
+              "completed": 3,
+              "successes": 1
+            },
+            "word2world": {
+              "completed": 3,
+              "successes": 1
             }
           }
         },
-        "physical_selection_pipelines": 12,
-        "physical_review_tokens": 17748,
-        "physical_actor_tail_tokens": 133633,
-        "physical_wm_tokens": 5663,
+        "physical_selection_pipelines": 84,
+        "physical_review_tokens": 150903,
+        "physical_actor_tail_tokens": 3904069,
+        "physical_wm_tokens": 36342,
         "preflight_completed": 0
       }
     },
@@ -553,5 +589,5 @@
     "completed": 12,
     "model_tokens": 19001
   },
-  "source_summary_canonical_sha256": "f6f5d24aa6201f3db792ecd83cc62792719485d3ab436b839622b6b088ae1e2b"
+  "source_summary_canonical_sha256": "40cf1c9ddba39c11944ee998cdaaf7c892a887dcc34a50bc63afbcab08b4a0e5"
 }
