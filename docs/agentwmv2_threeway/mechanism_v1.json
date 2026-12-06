@@ -1,9 +1,9 @@
 {
   "schema": "agentwmv2-mechanism-snapshot-v1",
-  "synced_at_utc": "2026-12-06T05:52:38.158755+00:00",
+  "synced_at_utc": "2026-12-06T07:23:01.954213+00:00",
   "source_code_commit": "707717633f5d461905abc23f22e0c6eb6f0046a3",
   "source_code_location": "lab mechanism worktree; results-only Git branch",
-  "source_summary_canonical_sha256": "74edec6456ad0150ce4d7f10e02685013dec1a73ac55c0e58c2fffc0567e0673",
+  "source_summary_canonical_sha256": "5bcd418feb1cbafc6d7b3df8e980bc569725e34efc7bb86ed7711532182f36fe",
   "frozen_inputs_digest": "d82b72ddba0d458a69863d5643c39629def02a43ea7ec1842390cf7f1c51ee64",
   "protocol": "threeway-replication-mechanism-v1",
   "sampling": {
@@ -37,60 +37,60 @@
     }
   },
   "summary": {
-    "phase": "states",
-    "states_completed": 0,
+    "phase": "completed",
+    "states_completed": 12,
     "expected_states": 12,
-    "branch_instances_completed": 0,
+    "branch_instances_completed": 144,
     "expected_branch_instances": 144,
     "errors": [],
     "groups": {
       "all/direct": {
-        "completed": 0,
-        "successes": 0,
+        "completed": 36,
+        "successes": 19,
         "changed_actions": 0,
         "failure_to_success": 0,
         "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "all_model_tokens_attributed": 4266347,
         "forecast_queries_attributed": 0,
         "review_errors": 0,
         "review_interface_errors": 0,
         "replan_rejections": 0
       },
       "all/reflection_only": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "completed": 36,
+        "successes": 23,
+        "changed_actions": 17,
+        "failure_to_success": 7,
+        "success_to_failure": 3,
+        "all_model_tokens_attributed": 4157218,
         "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "review_errors": 15,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 15
       },
       "all/oracle": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "completed": 36,
+        "successes": 22,
+        "changed_actions": 16,
+        "failure_to_success": 6,
+        "success_to_failure": 3,
+        "all_model_tokens_attributed": 4705463,
+        "forecast_queries_attributed": 36,
+        "review_errors": 16,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 16
       },
       "all/word2world": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "completed": 36,
+        "successes": 22,
+        "changed_actions": 17,
+        "failure_to_success": 5,
+        "success_to_failure": 2,
+        "all_model_tokens_attributed": 4601037,
+        "forecast_queries_attributed": 36,
+        "review_errors": 15,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 15
       },
       "coverage/direct": {
         "completed": 0,
@@ -141,105 +141,105 @@
         "replan_rejections": 0
       },
       "targeted_harm/direct": {
-        "completed": 0,
-        "successes": 0,
+        "completed": 18,
+        "successes": 15,
         "changed_actions": 0,
         "failure_to_success": 0,
         "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "all_model_tokens_attributed": 1539084,
         "forecast_queries_attributed": 0,
         "review_errors": 0,
         "review_interface_errors": 0,
         "replan_rejections": 0
       },
       "targeted_harm/reflection_only": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "completed": 18,
+        "successes": 13,
+        "changed_actions": 6,
+        "failure_to_success": 1,
+        "success_to_failure": 3,
+        "all_model_tokens_attributed": 1963631,
         "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "review_errors": 9,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 9
       },
       "targeted_harm/oracle": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
+        "completed": 18,
+        "successes": 14,
+        "changed_actions": 4,
         "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "success_to_failure": 1,
+        "all_model_tokens_attributed": 1862013,
+        "forecast_queries_attributed": 18,
+        "review_errors": 7,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 7
       },
       "targeted_harm/word2world": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
+        "completed": 18,
+        "successes": 15,
+        "changed_actions": 5,
         "failure_to_success": 0,
         "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "all_model_tokens_attributed": 1712342,
+        "forecast_queries_attributed": 18,
+        "review_errors": 9,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 9
       },
       "targeted_rescue/direct": {
-        "completed": 0,
-        "successes": 0,
+        "completed": 18,
+        "successes": 4,
         "changed_actions": 0,
         "failure_to_success": 0,
         "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "all_model_tokens_attributed": 2727263,
         "forecast_queries_attributed": 0,
         "review_errors": 0,
         "review_interface_errors": 0,
         "replan_rejections": 0
       },
       "targeted_rescue/reflection_only": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
+        "completed": 18,
+        "successes": 10,
+        "changed_actions": 11,
+        "failure_to_success": 6,
         "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
+        "all_model_tokens_attributed": 2193587,
         "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "review_errors": 6,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 6
       },
       "targeted_rescue/oracle": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "completed": 18,
+        "successes": 8,
+        "changed_actions": 12,
+        "failure_to_success": 6,
+        "success_to_failure": 2,
+        "all_model_tokens_attributed": 2843450,
+        "forecast_queries_attributed": 18,
+        "review_errors": 9,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 9
       },
       "targeted_rescue/word2world": {
-        "completed": 0,
-        "successes": 0,
-        "changed_actions": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "all_model_tokens_attributed": 0,
-        "forecast_queries_attributed": 0,
-        "review_errors": 0,
+        "completed": 18,
+        "successes": 7,
+        "changed_actions": 12,
+        "failure_to_success": 5,
+        "success_to_failure": 2,
+        "all_model_tokens_attributed": 2888695,
+        "forecast_queries_attributed": 18,
+        "review_errors": 6,
         "review_interface_errors": 0,
-        "replan_rejections": 0
+        "replan_rejections": 6
       }
     },
-    "physical_rollouts": 0,
+    "physical_rollouts": 67,
     "interpretation": "Twelve outcome-selected first-edit states from six gains/six losses; 144 nominal branches with shared continuations. Not 144 independent tasks; no causal assertion about the original first edit.",
-    "updated": 1796536353.4967554,
+    "updated": 1796541747.7091897,
     "source_forensics": {
       "cases": 20,
       "rescues": 10,
@@ -626,39 +626,1304 @@
     },
     "information_pairs": {
       "oracle_vs_reflection_only": {
-        "paired": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "equal_actions": 0,
-        "records": []
+        "paired": 36,
+        "failure_to_success": 3,
+        "success_to_failure": 4,
+        "equal_actions": 21,
+        "records": [
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          }
+        ]
       },
       "word2world_vs_reflection_only": {
-        "paired": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "equal_actions": 0,
-        "records": []
+        "paired": 36,
+        "failure_to_success": 4,
+        "success_to_failure": 5,
+        "equal_actions": 19,
+        "records": [
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          }
+        ]
       },
       "word2world_vs_oracle": {
-        "paired": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "equal_actions": 0,
-        "records": []
+        "paired": 36,
+        "failure_to_success": 1,
+        "success_to_failure": 1,
+        "equal_actions": 33,
+        "records": [
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          }
+        ]
       },
       "oracle_vs_direct": {
-        "paired": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "equal_actions": 0,
-        "records": []
+        "paired": 36,
+        "failure_to_success": 6,
+        "success_to_failure": 3,
+        "equal_actions": 20,
+        "records": [
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          }
+        ]
       },
       "word2world_vs_direct": {
-        "paired": 0,
-        "failure_to_success": 0,
-        "success_to_failure": 0,
-        "equal_actions": 0,
-        "records": []
+        "paired": 36,
+        "failure_to_success": 5,
+        "success_to_failure": 2,
+        "equal_actions": 19,
+        "records": [
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2352_s0_t002_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2353_s0_t002_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2355_s0_t004_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4261_s0_t007_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4262_s0_t008_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_135_s1_t020_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_2954_s1_t011_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_4260_s1_t006_targeted_rescue",
+            "seed": 2,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": false
+          },
+          {
+            "state_id": "sciworld_678_s1_t008_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 0,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 1,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_682_s1_t024_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 0,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 1,
+            "first_arm_success": false,
+            "second_arm_success": false,
+            "same_selected_action": true
+          },
+          {
+            "state_id": "sciworld_683_s1_t016_targeted_harm",
+            "seed": 2,
+            "first_arm_success": true,
+            "second_arm_success": true,
+            "same_selected_action": true
+          }
+        ]
       }
     },
     "preflight_completed": 6
