@@ -1,6 +1,6 @@
 {
   "schema": "shared-review-study-snapshot-v1",
-  "synced_at_utc": "2026-12-06T20:47:07.211597+00:00",
+  "synced_at_utc": "2026-12-06T20:59:44.405820+00:00",
   "source_code_commit": "4c050d2692f77bf25dcd517f91ef07557f73c937",
   "sampling": {
     "actor_temperature": 0.4,
@@ -143,9 +143,9 @@
     "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
   },
   "summary": {
-    "phase": "prospective_collection",
+    "phase": "prospective_prelabels",
     "error": null,
-    "updated": 1796590021.0148363,
+    "updated": 1796590782.01836,
     "stages": {
       "repair": {
         "phase": "completed",
@@ -376,16 +376,16 @@
       "prospective": null
     },
     "collection": {
-      "completed": 0,
+      "completed": 12,
       "expected": 12,
       "errors": 0,
-      "model_tokens": 0
+      "model_tokens": 1418691
     },
     "selection": null
   },
   "classification": {
-    "completed": 0,
-    "model_tokens": 0
+    "completed": 3,
+    "model_tokens": 4343
   },
-  "source_summary_canonical_sha256": "d10d0c4479a10e011c650524b01a0dd76c888baecc939f930f84f7ed9144736d"
+  "source_summary_canonical_sha256": "5eb76e41c2cbe0122a74bd4edd63853c9adf96c0a451861100dbc6fdc001f7fe"
 }
