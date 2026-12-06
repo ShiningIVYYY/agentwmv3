@@ -1,7 +1,7 @@
 # agentwmv3
 
 <!-- AGENTWMV2_THREEWAY_RESULTS -->
-AgentWMv2 补充实验：[SR-7B 三路分流最终结果与预测信息消融进度](docs/AGENTWMV2_THREEWAY_RESULTS.md)。450 次开发评测已完成；最佳组 64/90，纯 Agent 57/90。采用 ScienceWorld 1.2.3，与本仓库当前 9B／1.3.0 方法分别记录；270 次消融仍在运行，链接内为带时间戳快照。
+AgentWMv2 补充实验：[SR-7B 三路分流与预测信息消融最终结果](docs/AGENTWMV2_THREEWAY_RESULTS.md)。450 次开发评测已完成；最佳组 64/90，纯 Agent 57/90。采用 ScienceWorld 1.2.3，与本仓库当前 9B／1.3.0 方法分别记录；270 次消融已完成：WM 与纯 Agent 均 60/90，移除预测 56/90；初次整体提升未复现。
 <!-- /AGENTWMV2_THREEWAY_RESULTS -->
 
 Phase5.9 Experience-Only supplement COMPLETE: same12tasks×seeds0/1,original9B/Reviewer/Memory/Replay. Mean−2.7917/SR0%,173623Tokens/14verified lookaheads; Never−.5417/Always3.3333/Internal−10.8333/Full−19.375 retained. No Internal computation. Source/cost/initial-state/causal/prefix audit passes. See [report](docs/PHASE5_9_EXTERNAL_ONLY.md). SR integration is separate and still in progress; no Phase6.
