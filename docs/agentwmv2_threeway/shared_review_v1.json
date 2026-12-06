@@ -1,6 +1,6 @@
 {
   "schema": "shared-review-study-snapshot-v1",
-  "synced_at_utc": "2026-12-06T19:30:20.152765+00:00",
+  "synced_at_utc": "2026-12-06T20:47:07.211597+00:00",
   "source_code_commit": "4c050d2692f77bf25dcd517f91ef07557f73c937",
   "sampling": {
     "actor_temperature": 0.4,
@@ -143,216 +143,234 @@
     "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
   },
   "summary": {
-    "phase": "repair_diagnosis",
+    "phase": "prospective_collection",
     "error": null,
-    "updated": 1796585414.222886,
+    "updated": 1796590021.0148363,
     "stages": {
       "repair": {
-        "phase": "states",
-        "states_completed": 2,
+        "phase": "completed",
+        "states_completed": 12,
         "expected_states": 12,
-        "branch_instances_completed": 24,
+        "branch_instances_completed": 144,
         "expected_branch_instances": 144,
         "errors": [],
         "groups": {
           "all/direct": {
-            "completed": 6,
-            "successes": 6,
+            "completed": 36,
+            "successes": 17,
             "changed_actions": 0,
             "failure_to_success": 0,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 376564,
+            "all_model_tokens_attributed": 4310140,
             "forecast_queries_attributed": 0,
             "review_errors": 0,
             "review_interface_errors": 0,
             "replan_rejections": 0
           },
           "all/reflection_only": {
-            "completed": 6,
-            "successes": 5,
-            "changed_actions": 3,
-            "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 341187,
+            "completed": 36,
+            "successes": 20,
+            "changed_actions": 16,
+            "failure_to_success": 7,
+            "success_to_failure": 4,
+            "all_model_tokens_attributed": 3955715,
             "forecast_queries_attributed": 0,
-            "review_errors": 9,
+            "review_errors": 14,
             "review_interface_errors": 0,
-            "replan_rejections": 9
+            "replan_rejections": 14
           },
           "all/oracle": {
-            "completed": 6,
-            "successes": 5,
-            "changed_actions": 3,
-            "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 315724,
-            "forecast_queries_attributed": 6,
-            "review_errors": 2,
+            "completed": 36,
+            "successes": 20,
+            "changed_actions": 16,
+            "failure_to_success": 5,
+            "success_to_failure": 2,
+            "all_model_tokens_attributed": 3539841,
+            "forecast_queries_attributed": 36,
+            "review_errors": 10,
             "review_interface_errors": 0,
-            "replan_rejections": 2
+            "replan_rejections": 10
           },
           "all/word2world": {
-            "completed": 6,
-            "successes": 5,
-            "changed_actions": 3,
-            "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 331165,
-            "forecast_queries_attributed": 6,
-            "review_errors": 2,
+            "completed": 36,
+            "successes": 19,
+            "changed_actions": 17,
+            "failure_to_success": 5,
+            "success_to_failure": 3,
+            "all_model_tokens_attributed": 3996221,
+            "forecast_queries_attributed": 36,
+            "review_errors": 13,
             "review_interface_errors": 0,
-            "replan_rejections": 2
+            "replan_rejections": 13
           },
           "targeted_harm/direct": {
-            "completed": 3,
-            "successes": 3,
+            "completed": 18,
+            "successes": 14,
             "changed_actions": 0,
             "failure_to_success": 0,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 158565,
+            "all_model_tokens_attributed": 1202914,
             "forecast_queries_attributed": 0,
             "review_errors": 0,
             "review_interface_errors": 0,
             "replan_rejections": 0
           },
           "targeted_harm/reflection_only": {
-            "completed": 3,
-            "successes": 2,
-            "changed_actions": 1,
-            "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 189031,
+            "completed": 18,
+            "successes": 11,
+            "changed_actions": 6,
+            "failure_to_success": 1,
+            "success_to_failure": 4,
+            "all_model_tokens_attributed": 1616641,
             "forecast_queries_attributed": 0,
-            "review_errors": 4,
+            "review_errors": 7,
             "review_interface_errors": 0,
-            "replan_rejections": 4
+            "replan_rejections": 7
           },
           "targeted_harm/oracle": {
-            "completed": 3,
-            "successes": 2,
-            "changed_actions": 1,
+            "completed": 18,
+            "successes": 12,
+            "changed_actions": 4,
             "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 158163,
-            "forecast_queries_attributed": 3,
-            "review_errors": 0,
+            "success_to_failure": 2,
+            "all_model_tokens_attributed": 1522783,
+            "forecast_queries_attributed": 18,
+            "review_errors": 6,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 6
           },
           "targeted_harm/word2world": {
-            "completed": 3,
-            "successes": 2,
-            "changed_actions": 1,
+            "completed": 18,
+            "successes": 11,
+            "changed_actions": 5,
             "failure_to_success": 0,
-            "success_to_failure": 1,
-            "all_model_tokens_attributed": 166059,
-            "forecast_queries_attributed": 3,
-            "review_errors": 0,
+            "success_to_failure": 3,
+            "all_model_tokens_attributed": 1930839,
+            "forecast_queries_attributed": 18,
+            "review_errors": 9,
             "review_interface_errors": 0,
-            "replan_rejections": 0
+            "replan_rejections": 9
           },
           "targeted_rescue/direct": {
-            "completed": 3,
+            "completed": 18,
             "successes": 3,
             "changed_actions": 0,
             "failure_to_success": 0,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 217999,
+            "all_model_tokens_attributed": 3107226,
             "forecast_queries_attributed": 0,
             "review_errors": 0,
             "review_interface_errors": 0,
             "replan_rejections": 0
           },
           "targeted_rescue/reflection_only": {
-            "completed": 3,
-            "successes": 3,
-            "changed_actions": 2,
-            "failure_to_success": 0,
+            "completed": 18,
+            "successes": 9,
+            "changed_actions": 10,
+            "failure_to_success": 6,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 152156,
+            "all_model_tokens_attributed": 2339074,
             "forecast_queries_attributed": 0,
-            "review_errors": 5,
+            "review_errors": 7,
             "review_interface_errors": 0,
-            "replan_rejections": 5
+            "replan_rejections": 7
           },
           "targeted_rescue/oracle": {
-            "completed": 3,
-            "successes": 3,
-            "changed_actions": 2,
-            "failure_to_success": 0,
+            "completed": 18,
+            "successes": 8,
+            "changed_actions": 12,
+            "failure_to_success": 5,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 157561,
-            "forecast_queries_attributed": 3,
-            "review_errors": 2,
+            "all_model_tokens_attributed": 2017058,
+            "forecast_queries_attributed": 18,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 2
+            "replan_rejections": 4
           },
           "targeted_rescue/word2world": {
-            "completed": 3,
-            "successes": 3,
-            "changed_actions": 2,
-            "failure_to_success": 0,
+            "completed": 18,
+            "successes": 8,
+            "changed_actions": 12,
+            "failure_to_success": 5,
             "success_to_failure": 0,
-            "all_model_tokens_attributed": 165106,
-            "forecast_queries_attributed": 3,
-            "review_errors": 2,
+            "all_model_tokens_attributed": 2065382,
+            "forecast_queries_attributed": 18,
+            "review_errors": 4,
             "review_interface_errors": 0,
-            "replan_rejections": 2
+            "replan_rejections": 4
           }
         },
-        "physical_rollouts": 12,
+        "physical_rollouts": 62,
         "interpretation": "Shared identical visible selection inputs and action continuations; source strata/model prelabels are not expert necessity labels. Nominal branches are not independent tasks.",
-        "updated": 1796585414.2199314,
+        "updated": 1796590020.9211838,
         "information_pairs": {
           "oracle_vs_reflection_only": {
-            "paired": 6,
-            "failure_to_success": 1,
-            "success_to_failure": 1,
-            "equal_actions": 1,
+            "paired": 36,
+            "failure_to_success": 4,
+            "success_to_failure": 4,
+            "equal_actions": 23,
             "equal_inputs": 0,
             "equal_input_violations": 0
           },
           "word2world_vs_reflection_only": {
-            "paired": 6,
-            "failure_to_success": 1,
-            "success_to_failure": 1,
-            "equal_actions": 1,
+            "paired": 36,
+            "failure_to_success": 4,
+            "success_to_failure": 5,
+            "equal_actions": 22,
             "equal_inputs": 0,
             "equal_input_violations": 0
           },
           "word2world_vs_oracle": {
-            "paired": 6,
+            "paired": 36,
             "failure_to_success": 0,
-            "success_to_failure": 0,
-            "equal_actions": 6,
-            "equal_inputs": 6,
+            "success_to_failure": 1,
+            "equal_actions": 35,
+            "equal_inputs": 33,
             "equal_input_violations": 0
           }
         },
         "by_model_prelabel": {
           "SELF": {
             "direct": {
-              "completed": 6,
-              "successes": 6
+              "completed": 18,
+              "successes": 9
             },
             "reflection_only": {
-              "completed": 6,
-              "successes": 5
+              "completed": 18,
+              "successes": 9
             },
             "oracle": {
-              "completed": 6,
-              "successes": 5
+              "completed": 18,
+              "successes": 8
             },
             "word2world": {
-              "completed": 6,
-              "successes": 5
+              "completed": 18,
+              "successes": 8
+            }
+          },
+          "WM": {
+            "direct": {
+              "completed": 18,
+              "successes": 8
+            },
+            "reflection_only": {
+              "completed": 18,
+              "successes": 11
+            },
+            "oracle": {
+              "completed": 18,
+              "successes": 12
+            },
+            "word2world": {
+              "completed": 18,
+              "successes": 11
             }
           }
         },
-        "physical_selection_pipelines": 12,
-        "physical_review_tokens": 30674,
-        "physical_actor_tail_tokens": 667597,
-        "physical_wm_tokens": 5147,
+        "physical_selection_pipelines": 75,
+        "physical_review_tokens": 157723,
+        "physical_actor_tail_tokens": 7105766,
+        "physical_wm_tokens": 35100,
         "preflight_completed": 6
       },
       "prospective": null
@@ -369,5 +387,5 @@
     "completed": 0,
     "model_tokens": 0
   },
-  "source_summary_canonical_sha256": "fe0d51617a90402450c278302faf511410b0e49360cb80b26019f2118c003beb"
+  "source_summary_canonical_sha256": "d10d0c4479a10e011c650524b01a0dd76c888baecc939f930f84f7ed9144736d"
 }
