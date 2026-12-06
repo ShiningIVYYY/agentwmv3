@@ -1,7 +1,7 @@
 # agentwmv3
 
 <!-- AGENTWMV2_SHARED_REVIEW -->
-AgentWMv2：[相同输入共享修订与新任务变体诊断](docs/AGENTWMV2_SHARED_REVIEW_STUDY.md)，分阶段报告进度、共享一致性与实际成本；原有实验结果保留。
+AgentWMv2：[相同输入共享与新状态诊断](docs/AGENTWMV2_SHARED_REVIEW_STUDY.md)两阶段共 288 名义分支已完成。新状态直接／仅反思／Oracle／学习型 WM 成功数 25／25／27／25（各 36 配对）；Oracle 的小幅优势主要涉及有效动作保留和动作有效性，尚未验证真正未来规划收益；旧结果保留。
 <!-- /AGENTWMV2_SHARED_REVIEW -->
 
 <!-- AGENTWMV2_MECHANISM -->
