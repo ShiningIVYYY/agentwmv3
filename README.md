@@ -1,5 +1,9 @@
 # agentwmv3
 
+<!-- AGENTWMV2_INFORMATION_BOUNDARY_V2 -->
+AgentWMv2：[当前信息与未来后果分离的分类策略对照](docs/AGENTWMV2_INFORMATION_BOUNDARY_V2.md)，记录规则检查、真实观察与按需预测；保留此前各轮结果。
+<!-- /AGENTWMV2_INFORMATION_BOUNDARY_V2 -->
+
 <!-- AGENTWMV2_INFORMATION_BOUNDARY -->
 AgentWMv2：[当前信息与未来后果分离的分类策略对照](docs/AGENTWMV2_INFORMATION_BOUNDARY.md)，记录规则检查、真实观察与按需预测；保留此前各轮结果。
 <!-- /AGENTWMV2_INFORMATION_BOUNDARY -->
