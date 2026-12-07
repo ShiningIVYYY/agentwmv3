@@ -1,6 +1,6 @@
 {
   "schema": "information-boundary-study-snapshot-v1",
-  "synced_at_utc": "2026-12-07T00:48:15.305816+00:00",
+  "synced_at_utc": "2026-12-07T00:48:52.823946+00:00",
   "source_code_commit": "5914fb542c0c9f3ffee9720f6da381739de9cab0",
   "sampling": {
     "actor_temperature": 0.4,
@@ -260,11 +260,21 @@
     "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
   },
   "summary": {
-    "phase": "calibration",
+    "phase": "preflight",
     "error": null,
-    "updated": 1796604488.590289,
-    "calibration": null,
-    "preflight_completed": 0,
+    "updated": 1796604528.0105917,
+    "calibration": {
+      "passed": true,
+      "synthetic_correct": 11,
+      "synthetic_total": 12,
+      "threshold": "at least 10/12 plus valid-preparation and unobserved-goal-target checks and two of three future-consequence witnesses",
+      "interpretation": "Deductive hypothetical rule checks authored for development, not expert-human real-state classification accuracy. No held-out outcome tuning.",
+      "development_classes": {
+        "DIRECT": 11,
+        "OBSERVE": 1
+      }
+    },
+    "preflight_completed": 3,
     "collection": {
       "completed": 0,
       "expected": 12,
@@ -278,5 +288,5 @@
     "selection": null,
     "diagnosis": null
   },
-  "source_summary_canonical_sha256": "b13c1def1ee1bc9115adca1d890ae01185d1cd77558a2b91afe9903cb35ff739"
+  "source_summary_canonical_sha256": "9fb55a90dbd776432b3d74f23700af292f42f90386cb3413ef6317976618780d"
 }
