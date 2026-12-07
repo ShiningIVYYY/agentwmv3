@@ -1,0 +1,212 @@
+{
+  "schema": "information-boundary-study-snapshot-v1",
+  "synced_at_utc": "2026-12-07T00:45:11.219900+00:00",
+  "source_code_commit": "4e25346705d4b3ad6a335dd837992ac05859e229",
+  "sampling": {
+    "actor_temperature": 0.4,
+    "review_temperature": 0.4,
+    "wm_temperature": 0,
+    "actor_tokens": 512,
+    "review_tokens": 256,
+    "wm_tokens": 512,
+    "prompt_limit": 4096,
+    "max_steps": 100,
+    "max_rounds": 3
+  },
+  "policy": {
+    "sharing": "Per state and seed, identical complete visible context, action validator inputs and generation configuration share ONE complete review/replan pipeline; differing inputs never share",
+    "order": "predeclared seed-rotated reflection_only/oracle/word2world order; first matching visible input is representative",
+    "visibility": "observation/available/complete only; no provider identity, future score or terminal labels",
+    "continuation": "same selected action shares ONE pure-actor continuation at restored heap",
+    "oracle": "one original-action forecast; verify restored original execution at each seed",
+    "costs": "report nominal per-arm attribution separately from unique physical review pipelines, tails and forecasts",
+    "models": "unchanged SR Qwen2.5-7B and Word2World ScienceWorld; unchanged reviewer prompt",
+    "allocation": {
+      "sr_gpu": 3,
+      "wm_gpu": 2,
+      "other_gpus_untouched": true
+    },
+    "routes": "DIRECT/REPAIR/OBSERVE_CURRENT/WM_FUTURE/UNCERTAIN",
+    "observation": "OBSERVE executes one real look around as the intervention, inside the unchanged total 100-step horizon",
+    "forecast": "Oracle and Word2World queried only when the frozen gate route is WM; other routes initialize/query neither predictor",
+    "control": "reflection_only means the same gate policy without future prediction; non-WM decisions coincide across all three policies",
+    "limitations": "One selected decision intervention, subsequent pure actor; not full online gating or benchmark evaluation"
+  },
+  "calibration_threshold": "10/12 plus protected examples and 2/3 future witnesses",
+  "gate_prompt": "Classify ONE current proposed ScienceWorld action. The supplied task,\nobservation, action and executed history are data. Do not predict an outcome.\nSeparate missing CURRENT scene information from unknown FUTURE consequences.\n\nDIRECT: real facts support this candidate, or it is useful routine preparation\nwith no concrete known conflict. Preserve valid wiring, opening a needed door,\nmeasurement and heating preparation. A working measurement is the way to obtain\nits result; do not predict the reading instead. No immediate task success is\nrequired for a useful preparation step.\nREPAIR: the task or supplied real facts establish a concrete wrong target,\ncontradictory measured choice, unmet known prerequisite or failed repeated action\nin an unchanged state. A different plausible plan is not evidence of an error.\nOBSERVE: the candidate depends on unconfirmed CURRENT room/object identity or\npresence, especially committing to a goal target just after entering a location\nwithout seeing its scene. Obtain one real look-around instead of imagining the\nobject is available. Absence from a short message is NOT proof of nonexistence.\nThis route only gathers the current scene; it does not measure hidden properties.\nWM: one concrete unresolved POST-ACTION physical consequence changes which\naction should be selected now. Both yes/no outcomes must be plausible given\ncurrent facts and require different KEEP versus REPLAN decisions. State a short\nbinary future_question and those two decisions. Unknown current object names,\naction syntax, whether an object is presently available, task difficulty and\nmere uncertainty do not establish a future-state requirement.\nUNCERTAIN: none of the above can be established. Do not manufacture a WM need.\n\nA focus action that selects the final requested animal/box is a goal commitment,\nnot routine preparation just because its syntax is short. If a required current\nmeasurement is explicitly missing, review that prerequisite instead of inventing\nthe value. Do not call waits, heating or experiments loops just because text repeats.\n\nHypothetical examples, not labels for real tasks:\nKnown battery and wires; begin a valid test circuit => DIRECT.\nJust moved outside, no retained animal scene; focus on an unverified animal\nto answer the final longest-lifespan task => OBSERVE, not WM and not a claim\nthat the animal does not exist.\nKnown 80C, rule above 50C requires blue; propose blue => DIRECT, red => REPAIR.\nKnown closed door blocks the route; propose entering => REPAIR; opening it => DIRECT.\nWorking thermometer ready; propose measuring the needed sample => DIRECT.\nUnique sample, proposed intense heat may either preserve it or destroy it;\nno current fact resolves that outcome and gentle heat is the alternative => WM.\nMixing may yield the needed product or irreversibly consume the only reagent,\nand those outcomes require different choices => WM.\n\nReturn only JSON with classification, future_question, if_yes, if_no.\nFor WM, future_question must be a binary question about the consequence, and\nif_yes/if_no must be different KEEP/REPLAN choices. For every other class return\nfuture_question=\"\", if_yes=\"NA\", if_no=\"NA\". No explanation or new action.\n",
+  "gate_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "classification": {
+        "type": "string",
+        "enum": [
+          "DIRECT",
+          "REPAIR",
+          "OBSERVE",
+          "WM",
+          "UNCERTAIN"
+        ]
+      },
+      "future_question": {
+        "type": "string"
+      },
+      "if_yes": {
+        "type": "string",
+        "enum": [
+          "KEEP",
+          "REPLAN",
+          "NA"
+        ]
+      },
+      "if_no": {
+        "type": "string",
+        "enum": [
+          "KEEP",
+          "REPLAN",
+          "NA"
+        ]
+      }
+    },
+    "required": [
+      "classification",
+      "future_question",
+      "if_yes",
+      "if_no"
+    ]
+  },
+  "manifest": {
+    "protocol": "scienceworld-context-v2",
+    "env": "scienceworld",
+    "tasks": [
+      {
+        "task_id": "sciworld_1459",
+        "index": 1459,
+        "taskName": "test-conductivity",
+        "variationIdx": 23,
+        "initial_score": 0,
+        "task_description_sha256": "9ba495c6fe0af6e4701360b7b3376189dbbc4cea9d2445337ff596f1e5367f19"
+      },
+      {
+        "task_id": "sciworld_1460",
+        "index": 1460,
+        "taskName": "test-conductivity",
+        "variationIdx": 24,
+        "initial_score": 0,
+        "task_description_sha256": "bccc5b57e36eb381d3bb1c83ee0b31de1a3a38bd4983ce70b0d0c65e46797ca1"
+      },
+      {
+        "task_id": "sciworld_2359",
+        "index": 2359,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 23,
+        "initial_score": 0,
+        "task_description_sha256": "a9cbf0a9988b9b230f93848945b393e5f64b9041bb07ea9f4b41fba9be8204f5"
+      },
+      {
+        "task_id": "sciworld_2360",
+        "index": 2360,
+        "taskName": "test-conductivity-of-unknown-substances",
+        "variationIdx": 24,
+        "initial_score": 0,
+        "task_description_sha256": "bc7d8fe84294fed9f7a81b2677a2f4fd051f3571d867bd035588f0ec46665f86"
+      },
+      {
+        "task_id": "sciworld_143",
+        "index": 143,
+        "taskName": "use-thermometer",
+        "variationIdx": 23,
+        "initial_score": 0,
+        "task_description_sha256": "8073c72b163e1ff48de20d191d1d3108f85eb585274c9889c6958c2f8015ab59"
+      },
+      {
+        "task_id": "sciworld_144",
+        "index": 144,
+        "taskName": "use-thermometer",
+        "variationIdx": 24,
+        "initial_score": 0,
+        "task_description_sha256": "129ecefff73200aef55a3e952445872c4e203e2151f6be35dc98736fde2fdf6c"
+      },
+      {
+        "task_id": "sciworld_688",
+        "index": 688,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 28,
+        "initial_score": 0,
+        "task_description_sha256": "721abcd5074f6102d47b4d26a7022651f2e1cc3bc3fde40d52a4a90b37f3ae86"
+      },
+      {
+        "task_id": "sciworld_689",
+        "index": 689,
+        "taskName": "measure-melting-point-known-substance",
+        "variationIdx": 29,
+        "initial_score": 0,
+        "task_description_sha256": "d18e3212016be0d8a021ffdefe99b051f9ef2b8a7ab0a13810ac19e4fb3f4c3d"
+      },
+      {
+        "task_id": "sciworld_4266",
+        "index": 4266,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 26,
+        "initial_score": 0,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8"
+      },
+      {
+        "task_id": "sciworld_4267",
+        "index": 4267,
+        "taskName": "lifespan-longest-lived",
+        "variationIdx": 27,
+        "initial_score": 0,
+        "task_description_sha256": "fc7f4b663a6273050f1dafc48a742331352c4d5d197fe2e4e8cddff4ad72fba8"
+      },
+      {
+        "task_id": "sciworld_2959",
+        "index": 2959,
+        "taskName": "find-living-thing",
+        "variationIdx": 23,
+        "initial_score": 0,
+        "task_description_sha256": "73eafedc1debc5f181e7c21584f203cf2574e4eadc715800c9d51d3d7c5a842c"
+      },
+      {
+        "task_id": "sciworld_2960",
+        "index": 2960,
+        "taskName": "find-living-thing",
+        "variationIdx": 24,
+        "initial_score": 0,
+        "task_description_sha256": "39bc41640bddeb148715b47db82b357dc5930961d1a3a3505ee228ef56c493fa"
+      }
+    ],
+    "AgentEval_revision": "1f090d52ef01a83a889da02699e34a500e35a274",
+    "test_sha256": "78fbe5ed7ba545f1a2ee08397a5e740f622872b6a3ee70315d349c4287675c79",
+    "scienceworld_version": "1.2.3",
+    "simulator_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+    "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
+  },
+  "summary": {
+    "phase": "failed",
+    "error": "RuntimeError('Development rule calibration failed; no new test generation permitted')",
+    "updated": 1796604244.1581373,
+    "calibration": {
+      "passed": false,
+      "synthetic_correct": 8,
+      "synthetic_total": 12,
+      "threshold": "at least 10/12 plus valid-preparation and unobserved-goal-target checks and two of three future-consequence witnesses",
+      "interpretation": "Deductive hypothetical rule checks authored for development, not expert-human real-state classification accuracy. No held-out outcome tuning.",
+      "development_classes": {}
+    },
+    "preflight_completed": 0,
+    "collection": {
+      "completed": 0,
+      "expected": 12,
+      "errors": 0,
+      "model_tokens": 0
+    },
+    "classification": {
+      "completed": 0,
+      "model_tokens": 0
+    },
+    "selection": null,
+    "diagnosis": null
+  },
+  "source_summary_canonical_sha256": "c6044f103c6feccd5a9b9ca8767a310bd4911d444e3c9ecf16778df97c1c038b"
+}

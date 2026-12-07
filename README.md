@@ -1,5 +1,9 @@
 # agentwmv3
 
+<!-- AGENTWMV2_INFORMATION_BOUNDARY -->
+AgentWMv2：[当前信息与未来后果分离的分类策略对照](docs/AGENTWMV2_INFORMATION_BOUNDARY.md)，记录规则检查、真实观察与按需预测；保留此前各轮结果。
+<!-- /AGENTWMV2_INFORMATION_BOUNDARY -->
+
 <!-- AGENTWMV2_SHARED_REVIEW -->
 AgentWMv2：[相同输入共享与新状态诊断](docs/AGENTWMV2_SHARED_REVIEW_STUDY.md)两阶段共 288 名义分支已完成。新状态直接／仅反思／Oracle／学习型 WM 成功数 25／25／27／25（各 36 配对）；Oracle 的小幅优势主要涉及有效动作保留和动作有效性，尚未验证真正未来规划收益；旧结果保留。
 <!-- /AGENTWMV2_SHARED_REVIEW -->
