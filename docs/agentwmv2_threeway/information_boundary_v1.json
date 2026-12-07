@@ -1,6 +1,6 @@
 {
   "schema": "information-boundary-study-snapshot-v1",
-  "synced_at_utc": "2026-12-07T00:45:11.219900+00:00",
+  "synced_at_utc": "2026-12-07T00:47:37.527022+00:00",
   "source_code_commit": "4e25346705d4b3ad6a335dd837992ac05859e229",
   "sampling": {
     "actor_temperature": 0.4,
