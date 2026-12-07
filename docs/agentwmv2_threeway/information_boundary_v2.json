@@ -1,6 +1,6 @@
 {
   "schema": "information-boundary-study-snapshot-v1",
-  "synced_at_utc": "2026-12-07T00:48:52.823946+00:00",
+  "synced_at_utc": "2026-12-07T00:50:13.473732+00:00",
   "source_code_commit": "5914fb542c0c9f3ffee9720f6da381739de9cab0",
   "sampling": {
     "actor_temperature": 0.4,
@@ -260,9 +260,9 @@
     "demo_sha256": "a6ab4fec3c9b8fda6a886517457d3d0b596fc52100f20016359396d2f97f0f82"
   },
   "summary": {
-    "phase": "preflight",
+    "phase": "collection",
     "error": null,
-    "updated": 1796604528.0105917,
+    "updated": 1796604604.182522,
     "calibration": {
       "passed": true,
       "synthetic_correct": 11,
@@ -274,12 +274,12 @@
         "OBSERVE": 1
       }
     },
-    "preflight_completed": 3,
+    "preflight_completed": 6,
     "collection": {
-      "completed": 0,
+      "completed": 3,
       "expected": 12,
       "errors": 0,
-      "model_tokens": 0
+      "model_tokens": 128287
     },
     "classification": {
       "completed": 0,
@@ -288,5 +288,5 @@
     "selection": null,
     "diagnosis": null
   },
-  "source_summary_canonical_sha256": "9fb55a90dbd776432b3d74f23700af292f42f90386cb3413ef6317976618780d"
+  "source_summary_canonical_sha256": "b5cdaa44b2e73c700aac9aa550c9d8cdfd7b2b709b084fb96c47ab156decf17e"
 }
